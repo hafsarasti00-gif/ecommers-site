@@ -1,0 +1,4105 @@
+[
+  {
+    "_id": "6a0df91291c51d610ba812ce",
+    "title": "Premium Culture Core T-Shirt",
+    "subTitle": "Men's casual wear",
+    "brand": "Shopique",
+    "category": "Men Dress",
+    "description": "Premium quality cotton t-shirt for everyday comfort.",
+    "price": 1190,
+    "images": [
+      "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=600"
+    ],
+    "rating": 4.5,
+    "createdAt": "2026-05-20T18:10:26.939Z",
+    "updatedAt": "2026-05-20T18:10:26.939Z"
+  },
+  {
+    "_id": "6a0df91291c51d610ba812cf",
+    "title": "Women's Floral Summer Dress",
+    "subTitle": "Elegant summer style",
+    "brand": "Shopique",
+    "category": "Women Dress",
+    "description": "Light floral dress perfect for summer occasions.",
+    "price": 2490,
+    "images": [
+      "https://images.unsplash.com/photo-1595777457583-95e059d581b8?w=600"
+    ],
+    "rating": 4.8,
+    "createdAt": "2026-05-20T18:10:26.939Z",
+    "updatedAt": "2026-05-20T18:10:26.939Z"
+  },
+  {
+    "_id": "6a0df91291c51d610ba812d0",
+    "title": "Sports Running Shoes",
+    "subTitle": "Performance footwear",
+    "brand": "Shopique",
+    "category": "Shoes",
+    "description": "Comfortable running shoes with excellent grip.",
+    "price": 3990,
+    "images": [
+      "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=600"
+    ],
+    "rating": 4.6,
+    "createdAt": "2026-05-20T18:10:26.939Z",
+    "updatedAt": "2026-05-20T18:10:26.939Z"
+  },
+  {
+    "_id": "6a0df941276377ee2c5671d7",
+    "title": "dress",
+    "subTitle": "dress",
+    "brand": "Shopique",
+    "category": "Men Dress",
+    "price": 1500,
+    "description": "Works now",
+    "images": [],
+    "createdAt": "2026-05-20T18:11:13.613Z",
+    "updatedAt": "2026-05-21T08:29:10.179Z"
+  },
+  {
+    "_id": "6a0dfa59276377ee2c5671d8",
+    "title": "men dress",
+    "subTitle": "men dress",
+    "brand": "Shopique",
+    "category": "Men Dress",
+    "price": 23142345,
+    "description": "best black out fit",
+    "images": [
+      "/uploads/1779351883585-838517010.jpg",
+      "/uploads/1779300953477-625635976.jpeg"
+    ],
+    "createdAt": "2026-05-20T18:15:53.492Z",
+    "updatedAt": "2026-05-21T08:24:43.594Z"
+  },
+  {
+    "_id": "6a0ebb7dbbca703bfd4876df",
+    "title": "causual",
+    "subTitle": "causual",
+    "brand": "Shopique",
+    "category": "Men Dress",
+    "price": 5500,
+    "description": "ok",
+    "images": [
+      "/uploads/1779352133961-989814817.jpg"
+    ],
+    "createdAt": "2026-05-21T07:59:57.875Z",
+    "updatedAt": "2026-05-21T08:28:53.969Z"
+  },
+  {
+    "_id": "6a0ebd0e3c5694e1de37fb13",
+    "title": "men dress",
+    "subTitle": "men dress",
+    "brand": "Shopique",
+    "category": "Men Dress",
+    "price": 999,
+    "description": "should appear",
+    "images": [
+      "/uploads/1779352245358-801280323.jpg"
+    ],
+    "createdAt": "2026-05-21T08:06:38.074Z",
+    "updatedAt": "2026-05-21T08:30:45.365Z"
+  },
+  {
+    "_id": "6a0ebd623c5694e1de37fb14",
+    "title": "mens dress",
+    "subTitle": "mens dress",
+    "brand": "Shopique",
+    "category": "Men Dress",
+    "price": 3200,
+    "description": "3452345",
+    "images": [
+      "/uploads/1779352222246-711255624.jpg",
+      "/uploads/1779350882322-393409144.jpeg"
+    ],
+    "createdAt": "2026-05-21T08:08:02.334Z",
+    "updatedAt": "2026-05-21T08:30:22.252Z"
+  },
+  {
+    "_id": "6a0ec0d53c5694e1de37fb15",
+    "title": "shirt",
+    "subTitle": "shirt",
+    "brand": "Shopique",
+    "category": "Men Dress",
+    "price": 550,
+    "description": "best for summer",
+    "images": [
+      "/uploads/1779351765687-993193843.jpg"
+    ],
+    "createdAt": "2026-05-21T08:22:45.694Z",
+    "updatedAt": "2026-05-21T08:22:45.694Z"
+  },
+  {
+    "_id": "6a0ec3613c5694e1de37fb17",
+    "title": "fastion",
+    "subTitle": "fastion",
+    "brand": "Shopique",
+    "category": "Women Dress",
+    "price": 1150,
+    "description": "best in quaily",
+    "images": [
+      "/uploads/1779352417808-953890390.jpg"
+    ],
+    "createdAt": "2026-05-21T08:33:37.812Z",
+    "updatedAt": "2026-05-21T08:33:37.812Z"
+  },
+  {
+    "_id": "6a0ec3d83c5694e1de37fb19",
+    "title": "hdijdijikdikik",
+    "subTitle": "hdijdijikdikik",
+    "brand": "Shopique",
+    "category": "Women Dress",
+    "price": 1120,
+    "description": "j2nx",
+    "images": [
+      "/uploads/1779352536702-901638013.jpg"
+    ],
+    "createdAt": "2026-05-21T08:35:36.705Z",
+    "updatedAt": "2026-05-21T08:35:36.705Z"
+  },
+  {
+    "_id": "6a0ec4463c5694e1de37fb1a",
+    "title": "girsl dress",
+    "subTitle": "girsl dress",
+    "brand": "Shopique",
+    "category": "Women Dress",
+    "price": 1550,
+    "description": "hduhchhhhhhskkkkkkkasjjhsjhhhsuh7uhwdhhiuuucc",
+    "images": [
+      "/uploads/1779352646879-891882752.jpg"
+    ],
+    "createdAt": "2026-05-21T08:37:26.882Z",
+    "updatedAt": "2026-05-21T08:37:26.882Z"
+  },
+  {
+    "_id": "6a0ec4b33c5694e1de37fb1b",
+    "title": "women dress",
+    "subTitle": "women dress",
+    "brand": "Shopique",
+    "category": "Women Dress",
+    "price": 111490,
+    "description": "nduujuuuuiijkj,skkjiwjijwsnjjndbbhdsjjie0938uriuf",
+    "images": [
+      "/uploads/1779352755554-546745603.jpg"
+    ],
+    "createdAt": "2026-05-21T08:39:15.557Z",
+    "updatedAt": "2026-05-21T08:39:15.557Z"
+  },
+  {
+    "_id": "6a0eec483c5694e1de37fb1c",
+    "title": "ghnmnm",
+    "subTitle": "ghnmnm",
+    "brand": "Shopique",
+    "category": "Makeup",
+    "price": 111,
+    "description": "tytuuuii",
+    "images": [
+      "/uploads/1779362888248-87684450.jpg"
+    ],
+    "createdAt": "2026-05-21T11:28:08.258Z",
+    "updatedAt": "2026-05-21T11:28:08.258Z"
+  },
+  {
+    "_id": "6a0f01091e921ee71af8f7d5",
+    "title": "Test500",
+    "subTitle": "Test500",
+    "brand": "Shopique",
+    "category": "Men Dress",
+    "price": 100,
+    "description": "test desc",
+    "images": [],
+    "createdAt": "2026-05-21T12:56:41.180Z",
+    "updatedAt": "2026-05-21T12:56:41.180Z"
+  },
+  {
+    "_id": "6a0f013e1e921ee71af8f7d6",
+    "title": "Fix Test",
+    "subTitle": "Fix Test",
+    "brand": "Shopique",
+    "category": "Women Dress",
+    "price": 500,
+    "description": "after fix",
+    "images": [],
+    "createdAt": "2026-05-21T12:57:34.925Z",
+    "updatedAt": "2026-05-21T12:57:34.925Z"
+  },
+  {
+    "_id": "3e6bdd33a83bb9430635aaf8",
+    "title": "shirt",
+    "subTitle": "shirt",
+    "brand": "Shopique",
+    "category": "Women Dress",
+    "price": 1223,
+    "description": "iwjdiwodijhdhfcyfcgyddewy8dujdjdhghsgvdgtgdyu",
+    "images": [
+      "/uploads/1779368501553-606224746.jpg"
+    ],
+    "createdAt": "2026-05-21T13:01:41.558Z",
+    "updatedAt": "2026-05-21T13:01:41.558Z"
+  },
+  {
+    "_id": "dd355882c0190ada5e83107c",
+    "title": "men dress",
+    "subTitle": "men dress",
+    "brand": "Shopique",
+    "category": "Men Dress",
+    "price": 2344,
+    "description": "ydhudjyufy",
+    "images": [
+      "/uploads/1779369323063-474065069.jpg"
+    ],
+    "createdAt": "2026-05-21T13:15:23.069Z",
+    "updatedAt": "2026-05-21T13:15:23.069Z"
+  },
+  {
+    "_id": "f0745d4c12388b8ba3c7fc6c",
+    "title": "Floral Wrap Dress",
+    "subTitle": "Elegant floral wrap",
+    "brand": "Shopique",
+    "collection": "Women's Fashion",
+    "category": "Dresses",
+    "description": "Lightweight floral wrap dress perfect for brunch and evenings.",
+    "price": 2499,
+    "images": [
+      "https://images.unsplash.com/photo-1572804013309-59a88b7e92f1?w=400&q=80"
+    ],
+    "badge": "New",
+    "rating": 4.5,
+    "reviewCount": 87,
+    "stock": 10,
+    "createdAt": "2026-05-22T21:42:08.573Z",
+    "updatedAt": "2026-05-22T21:42:08.573Z"
+  },
+  {
+    "_id": "088cc82735ceeadeff67bc1a",
+    "title": "Classic White Blouse",
+    "subTitle": "Office essential blouse",
+    "brand": "Shopique",
+    "collection": "Women's Fashion",
+    "category": "Dresses",
+    "description": "Crisp white blouse with a relaxed tailored fit.",
+    "price": 1299,
+    "images": [
+      "https://images.unsplash.com/photo-1594938298603-c8148c4b4d0e?w=400&q=80"
+    ],
+    "badge": "Hot",
+    "rating": 4,
+    "reviewCount": 64,
+    "stock": 10,
+    "createdAt": "2026-05-22T21:42:08.611Z",
+    "updatedAt": "2026-05-22T21:42:08.611Z"
+  },
+  {
+    "_id": "ea3e080625ee24125a922deb",
+    "title": "High-Waist Jeans",
+    "subTitle": "Stretch denim fit",
+    "brand": "Shopique",
+    "collection": "Women's Fashion",
+    "category": "Denim",
+    "description": "High-rise jeans with comfortable stretch denim.",
+    "price": 1899,
+    "images": [
+      "https://images.unsplash.com/photo-1541099649105-f69ad21f3246?w=400&q=80"
+    ],
+    "badge": "",
+    "rating": 4.8,
+    "reviewCount": 112,
+    "stock": 10,
+    "createdAt": "2026-05-22T21:42:08.643Z",
+    "updatedAt": "2026-05-22T21:42:08.643Z"
+  },
+  {
+    "_id": "9b133be28555a3a4a040f8d4",
+    "title": "Oversized Hoodie",
+    "subTitle": "Cozy streetwear hoodie",
+    "brand": "Shopique",
+    "collection": "Women's Fashion",
+    "category": "Clothes",
+    "description": "Soft oversized hoodie for casual everyday style.",
+    "price": 1599,
+    "images": [
+      "https://images.unsplash.com/photo-1556821840-3a63f15732ce?w=400&q=80"
+    ],
+    "badge": "Sale",
+    "rating": 4.2,
+    "reviewCount": 45,
+    "stock": 10,
+    "createdAt": "2026-05-22T21:42:08.671Z",
+    "updatedAt": "2026-05-22T21:42:08.671Z"
+  },
+  {
+    "_id": "097afec8f53aa20670a3e3f8",
+    "title": "Slim Fit Chinos",
+    "subTitle": "Smart casual chinos",
+    "brand": "Shopique",
+    "collection": "Men's Fashion",
+    "category": "Denim",
+    "description": "Slim fit chinos with a clean modern silhouette.",
+    "price": 1799,
+    "images": [
+      "https://images.unsplash.com/photo-1473966968600-fa801b869a1a?w=400&q=80"
+    ],
+    "badge": "",
+    "rating": 4.3,
+    "reviewCount": 58,
+    "stock": 10,
+    "createdAt": "2026-05-22T21:42:08.712Z",
+    "updatedAt": "2026-05-22T21:42:08.712Z"
+  },
+  {
+    "_id": "71dc97fe6a1452301ddebae5",
+    "title": "Oxford Button Shirt",
+    "subTitle": "Classic oxford cotton",
+    "brand": "Shopique",
+    "collection": "Men's Fashion",
+    "category": "Clothes",
+    "description": "Timeless oxford shirt for work and weekends.",
+    "price": 1499,
+    "images": [
+      "https://images.unsplash.com/photo-1598033129183-c4f50c736f10?w=400&q=80"
+    ],
+    "badge": "New",
+    "rating": 4.6,
+    "reviewCount": 73,
+    "stock": 10,
+    "createdAt": "2026-05-22T21:42:08.736Z",
+    "updatedAt": "2026-05-22T21:42:08.736Z"
+  },
+  {
+    "_id": "ba2938b6e29f18fa5bc48080",
+    "title": "Leather Sneakers",
+    "subTitle": "Premium leather sneakers",
+    "brand": "Shopique",
+    "collection": "Men's Fashion",
+    "category": "Shoes",
+    "description": "Comfortable leather sneakers with cushioned sole.",
+    "price": 3299,
+    "images": [
+      "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=400&q=80"
+    ],
+    "badge": "",
+    "rating": 4.9,
+    "reviewCount": 142,
+    "stock": 10,
+    "createdAt": "2026-05-22T21:42:08.769Z",
+    "updatedAt": "2026-05-22T21:42:08.769Z"
+  },
+  {
+    "_id": "4c1b0a0ec0c6963e17e0a738",
+    "title": "Classic Denim Jacket",
+    "subTitle": "Vintage wash denim",
+    "brand": "Shopique",
+    "collection": "Men's Fashion",
+    "category": "Denim",
+    "description": "Classic denim jacket with a vintage-inspired wash.",
+    "price": 2799,
+    "images": [
+      "https://images.unsplash.com/photo-1551537482-f2075a1d41f2?w=400&q=80"
+    ],
+    "badge": "Hot",
+    "rating": 4.4,
+    "reviewCount": 91,
+    "stock": 10,
+    "createdAt": "2026-05-22T21:42:08.794Z",
+    "updatedAt": "2026-05-22T21:42:08.794Z"
+  },
+  {
+    "_id": "8012072ee903ca4285d19c67",
+    "title": "Cute Printed Tee",
+    "subTitle": "Kids printed tee",
+    "brand": "Shopique",
+    "collection": "Kids' Fashion",
+    "category": "T-shirts",
+    "description": "Fun printed tee made from soft breathable cotton.",
+    "price": 699,
+    "images": [
+      "https://images.unsplash.com/photo-1519457431-44ccd64a579b?w=400&q=80"
+    ],
+    "badge": "New",
+    "rating": 4.1,
+    "reviewCount": 28,
+    "stock": 10,
+    "createdAt": "2026-05-22T21:42:08.819Z",
+    "updatedAt": "2026-05-22T21:42:08.819Z"
+  },
+  {
+    "_id": "d88bd717769a8b06869fc660",
+    "title": "Kids Denim Shorts",
+    "subTitle": "Summer denim shorts",
+    "brand": "Shopique",
+    "collection": "Kids' Fashion",
+    "category": "Denim",
+    "description": "Durable denim shorts for active kids.",
+    "price": 899,
+    "images": [
+      "https://images.unsplash.com/photo-1622290291468-a28f7a7dc6a8?w=400&q=80"
+    ],
+    "badge": "",
+    "rating": 3.9,
+    "reviewCount": 19,
+    "stock": 10,
+    "createdAt": "2026-05-22T21:42:08.848Z",
+    "updatedAt": "2026-05-22T21:42:08.848Z"
+  },
+  {
+    "_id": "f5e9b0f4a9618e9b4a94dff7",
+    "title": "Girls Floral Dress",
+    "subTitle": "Party floral dress",
+    "brand": "Shopique",
+    "collection": "Kids' Fashion",
+    "category": "Dresses",
+    "description": "Charming floral dress for special occasions.",
+    "price": 1099,
+    "images": [
+      "https://images.unsplash.com/photo-1518831959646-742c3a14ebf7?w=400&q=80"
+    ],
+    "badge": "Sale",
+    "rating": 4.7,
+    "reviewCount": 36,
+    "stock": 10,
+    "createdAt": "2026-05-22T21:42:08.881Z",
+    "updatedAt": "2026-05-22T21:42:08.881Z"
+  },
+  {
+    "_id": "666abebba9f8ab2f956238cf",
+    "title": "Kids Sneakers",
+    "subTitle": "Lightweight kids sneakers",
+    "brand": "Shopique",
+    "collection": "Kids' Fashion",
+    "category": "Shoes",
+    "description": "Lightweight sneakers with grip for everyday play.",
+    "price": 1299,
+    "images": [
+      "https://images.unsplash.com/photo-1560769629-975ec94e6a86?w=400&q=80"
+    ],
+    "badge": "",
+    "rating": 4.5,
+    "reviewCount": 41,
+    "stock": 10,
+    "createdAt": "2026-05-22T21:42:08.911Z",
+    "updatedAt": "2026-05-22T21:42:08.911Z"
+  },
+  {
+    "_id": "53f2bda86fb8e5a578294a45",
+    "title": "Floral Maxi Dress",
+    "subTitle": "Floral Maxi Dress",
+    "brand": "Shopique",
+    "collection": "Women's Fashion",
+    "category": "Dresses",
+    "description": "Floral Maxi Dress from Shopique — quality fashion for every occasion.",
+    "price": 2799,
+    "images": [
+      "https://images.unsplash.com/photo-1496747611176-843222e1e57c?w=400&q=80"
+    ],
+    "badge": "New",
+    "rating": 4.7,
+    "reviewCount": 134,
+    "stock": 15,
+    "createdAt": "2026-05-23T05:50:32.717Z",
+    "updatedAt": "2026-05-23T05:50:32.717Z"
+  },
+  {
+    "_id": "cd6f76fa2eea9374a5b3a83f",
+    "title": "Black Bodycon Dress",
+    "subTitle": "Black Bodycon Dress",
+    "brand": "Shopique",
+    "collection": "Women's Fashion",
+    "category": "Dresses",
+    "description": "Black Bodycon Dress from Shopique — quality fashion for every occasion.",
+    "price": 1999,
+    "images": [
+      "https://images.unsplash.com/photo-1539008835657-9e8e9680c956?w=400&q=80"
+    ],
+    "badge": "Hot",
+    "rating": 4.5,
+    "reviewCount": 98,
+    "stock": 15,
+    "createdAt": "2026-05-23T05:50:32.751Z",
+    "updatedAt": "2026-05-23T05:50:32.751Z"
+  },
+  {
+    "_id": "3e444c29ba1980f72c8131cc",
+    "title": "Boho Sundress",
+    "subTitle": "Boho Sundress",
+    "brand": "Shopique",
+    "collection": "Women's Fashion",
+    "category": "Dresses",
+    "description": "Boho Sundress from Shopique — quality fashion for every occasion.",
+    "price": 1599,
+    "images": [
+      "https://images.unsplash.com/photo-1485968579580-b6d095142e6e?w=400&q=80"
+    ],
+    "badge": "",
+    "rating": 4.3,
+    "reviewCount": 67,
+    "stock": 15,
+    "createdAt": "2026-05-23T05:50:32.772Z",
+    "updatedAt": "2026-05-23T05:50:32.772Z"
+  },
+  {
+    "_id": "e098da74b5fedf3768c521f3",
+    "title": "Wrap Midi Dress",
+    "subTitle": "Wrap Midi Dress",
+    "brand": "Shopique",
+    "collection": "Women's Fashion",
+    "category": "Dresses",
+    "description": "Wrap Midi Dress from Shopique — quality fashion for every occasion.",
+    "price": 2299,
+    "images": [
+      "https://images.unsplash.com/photo-1572804013309-59a88b7e92f1?w=400&q=80"
+    ],
+    "badge": "Sale",
+    "rating": 4.6,
+    "reviewCount": 112,
+    "stock": 15,
+    "createdAt": "2026-05-23T05:50:32.792Z",
+    "updatedAt": "2026-05-23T05:50:32.792Z"
+  },
+  {
+    "_id": "cbe9c90ea50ed24443adffba",
+    "title": "Off-Shoulder Dress",
+    "subTitle": "Off-Shoulder Dress",
+    "brand": "Shopique",
+    "collection": "Women's Fashion",
+    "category": "Dresses",
+    "description": "Off-Shoulder Dress from Shopique — quality fashion for every occasion.",
+    "price": 2499,
+    "images": [
+      "https://images.unsplash.com/photo-1518622358385-8ea7d0794bf6?w=400&q=80"
+    ],
+    "badge": "New",
+    "rating": 4.4,
+    "reviewCount": 89,
+    "stock": 15,
+    "createdAt": "2026-05-23T05:50:32.818Z",
+    "updatedAt": "2026-05-23T05:50:32.818Z"
+  },
+  {
+    "_id": "07f6454e3297a0e23e985354",
+    "title": "Linen Shirt Dress",
+    "subTitle": "Linen Shirt Dress",
+    "brand": "Shopique",
+    "collection": "Women's Fashion",
+    "category": "Dresses",
+    "description": "Linen Shirt Dress from Shopique — quality fashion for every occasion.",
+    "price": 1799,
+    "images": [
+      "https://images.unsplash.com/photo-1594938298603-c8148c4b4d0e?w=400&q=80"
+    ],
+    "badge": "",
+    "rating": 4.2,
+    "reviewCount": 54,
+    "stock": 15,
+    "createdAt": "2026-05-23T05:50:32.838Z",
+    "updatedAt": "2026-05-23T05:50:32.838Z"
+  },
+  {
+    "_id": "14009db8c2d8d61fe49ccd2c",
+    "title": "Velvet Evening Dress",
+    "subTitle": "Velvet Evening Dress",
+    "brand": "Shopique",
+    "collection": "Women's Fashion",
+    "category": "Dresses",
+    "description": "Velvet Evening Dress from Shopique — quality fashion for every occasion.",
+    "price": 3999,
+    "images": [
+      "https://images.unsplash.com/photo-1566479179817-c0a3bb3d2f86?w=400&q=80"
+    ],
+    "badge": "Hot",
+    "rating": 4.8,
+    "reviewCount": 156,
+    "stock": 15,
+    "createdAt": "2026-05-23T05:50:32.860Z",
+    "updatedAt": "2026-05-23T05:50:32.860Z"
+  },
+  {
+    "_id": "d7937500da88fbd9e2445a12",
+    "title": "Striped Casual Dress",
+    "subTitle": "Striped Casual Dress",
+    "brand": "Shopique",
+    "collection": "Women's Fashion",
+    "category": "Dresses",
+    "description": "Striped Casual Dress from Shopique — quality fashion for every occasion.",
+    "price": 1299,
+    "images": [
+      "https://images.unsplash.com/photo-1595777457583-95e059d581b8?w=400&q=80"
+    ],
+    "badge": "",
+    "rating": 4.1,
+    "reviewCount": 43,
+    "stock": 15,
+    "createdAt": "2026-05-23T05:50:32.883Z",
+    "updatedAt": "2026-05-23T05:50:32.883Z"
+  },
+  {
+    "_id": "0f8ae1090ea0aa8ac9aeff28",
+    "title": "Pleated Chiffon Dress",
+    "subTitle": "Pleated Chiffon Dress",
+    "brand": "Shopique",
+    "collection": "Women's Fashion",
+    "category": "Dresses",
+    "description": "Pleated Chiffon Dress from Shopique — quality fashion for every occasion.",
+    "price": 2199,
+    "images": [
+      "https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=400&q=80"
+    ],
+    "badge": "New",
+    "rating": 4.5,
+    "reviewCount": 77,
+    "stock": 15,
+    "createdAt": "2026-05-23T05:50:32.905Z",
+    "updatedAt": "2026-05-23T05:50:32.905Z"
+  },
+  {
+    "_id": "e0ed7de45bd6f6a4bde45293",
+    "title": "Satin Slip Dress",
+    "subTitle": "Satin Slip Dress",
+    "brand": "Shopique",
+    "collection": "Women's Fashion",
+    "category": "Dresses",
+    "description": "Satin Slip Dress from Shopique — quality fashion for every occasion.",
+    "price": 2899,
+    "images": [
+      "https://images.unsplash.com/photo-1509631179647-0177331693ae?w=400&q=80"
+    ],
+    "badge": "Sale",
+    "rating": 4.6,
+    "reviewCount": 91,
+    "stock": 15,
+    "createdAt": "2026-05-23T05:50:32.927Z",
+    "updatedAt": "2026-05-23T05:50:32.927Z"
+  },
+  {
+    "_id": "4c7005d6d3fdc756af428305",
+    "title": "Garden Party Dress",
+    "subTitle": "Garden Party Dress",
+    "brand": "Shopique",
+    "collection": "Women's Fashion",
+    "category": "Dresses",
+    "description": "Garden Party Dress from Shopique — quality fashion for every occasion.",
+    "price": 2499,
+    "images": [
+      "https://images.unsplash.com/photo-1612336307429-8a898d10e223?w=400&q=80"
+    ],
+    "badge": "",
+    "rating": 4.4,
+    "reviewCount": 63,
+    "stock": 15,
+    "createdAt": "2026-05-23T05:50:32.950Z",
+    "updatedAt": "2026-05-23T05:50:32.950Z"
+  },
+  {
+    "_id": "505772a15e626da681e3bb91",
+    "title": "Ruffle Hem Dress",
+    "subTitle": "Ruffle Hem Dress",
+    "brand": "Shopique",
+    "collection": "Women's Fashion",
+    "category": "Dresses",
+    "description": "Ruffle Hem Dress from Shopique — quality fashion for every occasion.",
+    "price": 1899,
+    "images": [
+      "https://images.unsplash.com/photo-1550639525-c97d455acf70?w=400&q=80"
+    ],
+    "badge": "Hot",
+    "rating": 4.3,
+    "reviewCount": 48,
+    "stock": 15,
+    "createdAt": "2026-05-23T05:50:32.970Z",
+    "updatedAt": "2026-05-23T05:50:32.970Z"
+  },
+  {
+    "_id": "6f1133f285e7811cd1b302ff",
+    "title": "Denim Pinafore Dress",
+    "subTitle": "Denim Pinafore Dress",
+    "brand": "Shopique",
+    "collection": "Women's Fashion",
+    "category": "Dresses",
+    "description": "Denim Pinafore Dress from Shopique — quality fashion for every occasion.",
+    "price": 1699,
+    "images": [
+      "https://images.unsplash.com/photo-1434389677669-e08b4cac3105?w=400&q=80"
+    ],
+    "badge": "",
+    "rating": 4.2,
+    "reviewCount": 39,
+    "stock": 15,
+    "createdAt": "2026-05-23T05:50:32.990Z",
+    "updatedAt": "2026-05-23T05:50:32.990Z"
+  },
+  {
+    "_id": "15c89aafd31cc97e435df09b",
+    "title": "Tropical Print Dress",
+    "subTitle": "Tropical Print Dress",
+    "brand": "Shopique",
+    "collection": "Women's Fashion",
+    "category": "Dresses",
+    "description": "Tropical Print Dress from Shopique — quality fashion for every occasion.",
+    "price": 2099,
+    "images": [
+      "https://images.unsplash.com/photo-1502716119720-b23a93e5fe1b?w=400&q=80"
+    ],
+    "badge": "New",
+    "rating": 4.5,
+    "reviewCount": 82,
+    "stock": 15,
+    "createdAt": "2026-05-23T05:50:33.010Z",
+    "updatedAt": "2026-05-23T05:50:33.010Z"
+  },
+  {
+    "_id": "4541c8b5745a599eaac7c066",
+    "title": "Knit Sweater Dress",
+    "subTitle": "Knit Sweater Dress",
+    "brand": "Shopique",
+    "collection": "Women's Fashion",
+    "category": "Dresses",
+    "description": "Knit Sweater Dress from Shopique — quality fashion for every occasion.",
+    "price": 2599,
+    "images": [
+      "https://images.unsplash.com/photo-1581044777550-4cfa60707c03?w=400&q=80"
+    ],
+    "badge": "",
+    "rating": 4.7,
+    "reviewCount": 119,
+    "stock": 15,
+    "createdAt": "2026-05-23T05:50:33.033Z",
+    "updatedAt": "2026-05-23T05:50:33.033Z"
+  },
+  {
+    "_id": "495804ce2e80b039ca91c2a7",
+    "title": "Polka Dot Dress",
+    "subTitle": "Polka Dot Dress",
+    "brand": "Shopique",
+    "collection": "Women's Fashion",
+    "category": "Dresses",
+    "description": "Polka Dot Dress from Shopique — quality fashion for every occasion.",
+    "price": 1499,
+    "images": [
+      "https://images.unsplash.com/photo-1496360166961-10a51d5f367a?w=400&q=80"
+    ],
+    "badge": "Sale",
+    "rating": 4,
+    "reviewCount": 35,
+    "stock": 15,
+    "createdAt": "2026-05-23T05:50:33.052Z",
+    "updatedAt": "2026-05-23T05:50:33.052Z"
+  },
+  {
+    "_id": "ca64e3009d55e821d3aad911",
+    "title": "Asymmetric Hem Dress",
+    "subTitle": "Asymmetric Hem Dress",
+    "brand": "Shopique",
+    "collection": "Women's Fashion",
+    "category": "Dresses",
+    "description": "Asymmetric Hem Dress from Shopique — quality fashion for every occasion.",
+    "price": 2799,
+    "images": [
+      "/uploads/1779527222933-410828725.jpg",
+      "https://images.unsplash.com/photo-1464660756952-5a3360e6b5cb?w=400&q=80"
+    ],
+    "badge": "Hot",
+    "rating": 4.6,
+    "reviewCount": 101,
+    "stock": 15,
+    "createdAt": "2026-05-23T05:50:33.073Z",
+    "updatedAt": "2026-05-23T09:07:02.941Z"
+  },
+  {
+    "_id": "5638e6fe168266d9ef0ad434",
+    "title": "Lace Trim Dress",
+    "subTitle": "Lace Trim Dress",
+    "brand": "Shopique",
+    "collection": "Women's Fashion",
+    "category": "Dresses",
+    "description": "Lace Trim Dress from Shopique — quality fashion for every occasion.",
+    "price": 3199,
+    "images": [
+      "https://images.unsplash.com/photo-1487222477894-8943e31ef7b2?w=400&q=80"
+    ],
+    "badge": "",
+    "rating": 4.8,
+    "reviewCount": 143,
+    "stock": 15,
+    "createdAt": "2026-05-23T05:50:33.093Z",
+    "updatedAt": "2026-05-23T05:50:33.093Z"
+  },
+  {
+    "_id": "930dbfcc123ffa1e8c47489b",
+    "title": "Cold Shoulder Dress",
+    "subTitle": "Cold Shoulder Dress",
+    "brand": "Shopique",
+    "collection": "Women's Fashion",
+    "category": "Dresses",
+    "description": "Cold Shoulder Dress from Shopique — quality fashion for every occasion.",
+    "price": 1999,
+    "images": [
+      "https://images.unsplash.com/photo-1544441893-675973e31985?w=400&q=80"
+    ],
+    "badge": "New",
+    "rating": 4.3,
+    "reviewCount": 58,
+    "stock": 15,
+    "createdAt": "2026-05-23T05:50:33.116Z",
+    "updatedAt": "2026-05-23T05:50:33.116Z"
+  },
+  {
+    "_id": "9cb3660af09e65de6bfe5e86",
+    "title": "Sequin Party Dress",
+    "subTitle": "Sequin Party Dress",
+    "brand": "Shopique",
+    "collection": "Women's Fashion",
+    "category": "Dresses",
+    "description": "Sequin Party Dress from Shopique — quality fashion for every occasion.",
+    "price": 4499,
+    "images": [
+      "/uploads/1779527187405-281202719.jpg",
+      "https://images.unsplash.com/photo-1566479179817-c0a3bb3d2f86?w=400&q=80"
+    ],
+    "badge": "Hot",
+    "rating": 4.9,
+    "reviewCount": 187,
+    "stock": 15,
+    "createdAt": "2026-05-23T05:50:33.136Z",
+    "updatedAt": "2026-05-23T09:06:27.417Z"
+  },
+  {
+    "_id": "8144c7bde56acb861db1281e",
+    "title": "Shirt Wrap Dress",
+    "subTitle": "Shirt Wrap Dress",
+    "brand": "Shopique",
+    "collection": "Women's Fashion",
+    "category": "Dresses",
+    "description": "Shirt Wrap Dress from Shopique — quality fashion for every occasion.",
+    "price": 1799,
+    "images": [
+      "/uploads/1779527174893-55265572.jpg",
+      "https://images.unsplash.com/photo-1583496661160-fb5974ca0e8e?w=400&q=80"
+    ],
+    "badge": "",
+    "rating": 4.2,
+    "reviewCount": 46,
+    "stock": 15,
+    "createdAt": "2026-05-23T05:50:33.156Z",
+    "updatedAt": "2026-05-23T09:06:14.904Z"
+  },
+  {
+    "_id": "be06677fae0480b085eb7384",
+    "title": "Flare Mini Dress",
+    "subTitle": "Flare Mini Dress",
+    "brand": "Shopique",
+    "collection": "Women's Fashion",
+    "category": "Dresses",
+    "description": "Flare Mini Dress from Shopique — quality fashion for every occasion.",
+    "price": 1599,
+    "images": [
+      "https://images.unsplash.com/photo-1568252542512-9fe8fe9c87bb?w=400&q=80"
+    ],
+    "badge": "Sale",
+    "rating": 4.4,
+    "reviewCount": 72,
+    "stock": 15,
+    "createdAt": "2026-05-23T05:50:33.176Z",
+    "updatedAt": "2026-05-23T05:50:33.176Z"
+  },
+  {
+    "_id": "743606dda52bdc3c18ba665c",
+    "title": "White Oversized Tee",
+    "subTitle": "White Oversized Tee",
+    "brand": "Shopique",
+    "collection": "Women's Fashion",
+    "category": "T-shirts",
+    "description": "White Oversized Tee from Shopique — quality fashion for every occasion.",
+    "price": 799,
+    "images": [
+      "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=400&q=80"
+    ],
+    "badge": "New",
+    "rating": 4.3,
+    "reviewCount": 88,
+    "stock": 15,
+    "createdAt": "2026-05-23T05:50:33.200Z",
+    "updatedAt": "2026-05-23T05:50:33.200Z"
+  },
+  {
+    "_id": "7056b2d444573a98b1d5e08c",
+    "title": "Graphic Print Tee",
+    "subTitle": "Graphic Print Tee",
+    "brand": "Shopique",
+    "collection": "Men's Fashion",
+    "category": "T-shirts",
+    "description": "Graphic Print Tee from Shopique — quality fashion for every occasion.",
+    "price": 999,
+    "images": [
+      "https://images.unsplash.com/photo-1503341504253-dff4815485f1?w=400&q=80"
+    ],
+    "badge": "Hot",
+    "rating": 4.5,
+    "reviewCount": 124,
+    "stock": 15,
+    "createdAt": "2026-05-23T05:50:33.220Z",
+    "updatedAt": "2026-05-23T05:50:33.220Z"
+  },
+  {
+    "_id": "f765e2057fd76df368aa3c5a",
+    "title": "Polo Shirt White",
+    "subTitle": "Polo Shirt White",
+    "brand": "Shopique",
+    "collection": "Men's Fashion",
+    "category": "T-shirts",
+    "description": "Polo Shirt White from Shopique — quality fashion for every occasion.",
+    "price": 1199,
+    "images": [
+      "https://images.unsplash.com/photo-1625910513163-85fe9f7eb9d4?w=400&q=80"
+    ],
+    "badge": "",
+    "rating": 4.4,
+    "reviewCount": 76,
+    "stock": 15,
+    "createdAt": "2026-05-23T05:50:33.240Z",
+    "updatedAt": "2026-05-23T05:50:33.240Z"
+  },
+  {
+    "_id": "aa6c1bd7bb0ce0a1b431ae44",
+    "title": "Crop Top Black",
+    "subTitle": "Crop Top Black",
+    "brand": "Shopique",
+    "collection": "Women's Fashion",
+    "category": "T-shirts",
+    "description": "Crop Top Black from Shopique — quality fashion for every occasion.",
+    "price": 699,
+    "images": [
+      "https://images.unsplash.com/photo-1503342394128-c104d54dba01?w=400&q=80"
+    ],
+    "badge": "Sale",
+    "rating": 4.2,
+    "reviewCount": 53,
+    "stock": 15,
+    "createdAt": "2026-05-23T05:50:33.260Z",
+    "updatedAt": "2026-05-23T05:50:33.260Z"
+  },
+  {
+    "_id": "1bee584ff61ac630451f998a",
+    "title": "Striped Polo Tee",
+    "subTitle": "Striped Polo Tee",
+    "brand": "Shopique",
+    "collection": "Men's Fashion",
+    "category": "T-shirts",
+    "description": "Striped Polo Tee from Shopique — quality fashion for every occasion.",
+    "price": 1099,
+    "images": [
+      "https://images.unsplash.com/photo-1576566588028-4147f3842f27?w=400&q=80"
+    ],
+    "badge": "",
+    "rating": 4.3,
+    "reviewCount": 61,
+    "stock": 15,
+    "createdAt": "2026-05-23T05:50:33.284Z",
+    "updatedAt": "2026-05-23T05:50:33.284Z"
+  },
+  {
+    "_id": "f986ec60688c70292e3e86d1",
+    "title": "V-Neck Basic Tee",
+    "subTitle": "V-Neck Basic Tee",
+    "brand": "Shopique",
+    "collection": "Women's Fashion",
+    "category": "T-shirts",
+    "description": "V-Neck Basic Tee from Shopique — quality fashion for every occasion.",
+    "price": 599,
+    "images": [
+      "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=400&q=80"
+    ],
+    "badge": "New",
+    "rating": 4.1,
+    "reviewCount": 42,
+    "stock": 15,
+    "createdAt": "2026-05-23T05:50:33.304Z",
+    "updatedAt": "2026-05-23T05:50:33.304Z"
+  },
+  {
+    "_id": "80a32d4880307ad93beed039",
+    "title": "Vintage Band Tee",
+    "subTitle": "Vintage Band Tee",
+    "brand": "Shopique",
+    "collection": "Men's Fashion",
+    "category": "T-shirts",
+    "description": "Vintage Band Tee from Shopique — quality fashion for every occasion.",
+    "price": 1299,
+    "images": [
+      "https://images.unsplash.com/photo-1529374255404-311a2a4f1fd9?w=400&q=80"
+    ],
+    "badge": "Hot",
+    "rating": 4.6,
+    "reviewCount": 109,
+    "stock": 15,
+    "createdAt": "2026-05-23T05:50:33.325Z",
+    "updatedAt": "2026-05-23T05:50:33.325Z"
+  },
+  {
+    "_id": "03f0a420da93f225017db9e1",
+    "title": "Tie-Dye Tee",
+    "subTitle": "Tie-Dye Tee",
+    "brand": "Shopique",
+    "collection": "Women's Fashion",
+    "category": "T-shirts",
+    "description": "Tie-Dye Tee from Shopique — quality fashion for every occasion.",
+    "price": 899,
+    "images": [
+      "https://images.unsplash.com/photo-1562157873-818bc0726f68?w=400&q=80"
+    ],
+    "badge": "",
+    "rating": 4,
+    "reviewCount": 38,
+    "stock": 15,
+    "createdAt": "2026-05-23T05:50:33.366Z",
+    "updatedAt": "2026-05-23T05:50:33.366Z"
+  },
+  {
+    "_id": "5545de4e5a09d35af86ee4f4",
+    "title": "Ribbed Fitted Top",
+    "subTitle": "Ribbed Fitted Top",
+    "brand": "Shopique",
+    "collection": "Women's Fashion",
+    "category": "T-shirts",
+    "description": "Ribbed Fitted Top from Shopique — quality fashion for every occasion.",
+    "price": 799,
+    "images": [
+      "https://images.unsplash.com/photo-1434389677669-e08b4cac3105?w=400&q=80"
+    ],
+    "badge": "Sale",
+    "rating": 4.4,
+    "reviewCount": 67,
+    "stock": 15,
+    "createdAt": "2026-05-23T05:50:33.389Z",
+    "updatedAt": "2026-05-23T05:50:33.389Z"
+  },
+  {
+    "_id": "d3f09b99d134fe56a87aac11",
+    "title": "Long Sleeve Tee",
+    "subTitle": "Long Sleeve Tee",
+    "brand": "Shopique",
+    "collection": "Men's Fashion",
+    "category": "T-shirts",
+    "description": "Long Sleeve Tee from Shopique — quality fashion for every occasion.",
+    "price": 1099,
+    "images": [
+      "https://images.unsplash.com/photo-1618354691373-d851c5c3a990?w=400&q=80"
+    ],
+    "badge": "",
+    "rating": 4.2,
+    "reviewCount": 49,
+    "stock": 15,
+    "createdAt": "2026-05-23T05:50:33.409Z",
+    "updatedAt": "2026-05-23T05:50:33.409Z"
+  },
+  {
+    "_id": "54c706dff9cd38ef1ac608fd",
+    "title": "Color Block Tee",
+    "subTitle": "Color Block Tee",
+    "brand": "Shopique",
+    "collection": "Men's Fashion",
+    "category": "T-shirts",
+    "description": "Color Block Tee from Shopique — quality fashion for every occasion.",
+    "price": 949,
+    "images": [
+      "https://images.unsplash.com/photo-1581655353564-df123a1eb820?w=400&q=80"
+    ],
+    "badge": "New",
+    "rating": 4.5,
+    "reviewCount": 83,
+    "stock": 15,
+    "createdAt": "2026-05-23T05:50:33.433Z",
+    "updatedAt": "2026-05-23T05:50:33.433Z"
+  },
+  {
+    "_id": "470f758e7ef91592d1612132",
+    "title": "Floral Crop Top",
+    "subTitle": "Floral Crop Top",
+    "brand": "Shopique",
+    "collection": "Women's Fashion",
+    "category": "T-shirts",
+    "description": "Floral Crop Top from Shopique — quality fashion for every occasion.",
+    "price": 749,
+    "images": [
+      "https://images.unsplash.com/photo-1503342394128-c104d54dba01?w=400&q=80"
+    ],
+    "badge": "Hot",
+    "rating": 4.3,
+    "reviewCount": 57,
+    "stock": 15,
+    "createdAt": "2026-05-23T05:50:33.454Z",
+    "updatedAt": "2026-05-23T05:50:33.454Z"
+  },
+  {
+    "_id": "de92c8fcc1929fe96a144ac2",
+    "title": "Plain Black Tee",
+    "subTitle": "Plain Black Tee",
+    "brand": "Shopique",
+    "collection": "Men's Fashion",
+    "category": "T-shirts",
+    "description": "Plain Black Tee from Shopique — quality fashion for every occasion.",
+    "price": 599,
+    "images": [
+      "https://images.unsplash.com/photo-1576566588028-4147f3842f27?w=400&q=80"
+    ],
+    "badge": "",
+    "rating": 4.1,
+    "reviewCount": 31,
+    "stock": 15,
+    "createdAt": "2026-05-23T05:50:33.474Z",
+    "updatedAt": "2026-05-23T05:50:33.474Z"
+  },
+  {
+    "_id": "7bbb704224331a9d9a905d76",
+    "title": "Henley Tee",
+    "subTitle": "Henley Tee",
+    "brand": "Shopique",
+    "collection": "Men's Fashion",
+    "category": "T-shirts",
+    "description": "Henley Tee from Shopique — quality fashion for every occasion.",
+    "price": 1199,
+    "images": [
+      "https://images.unsplash.com/photo-1596755389378-c31d21fd1273?w=400&q=80"
+    ],
+    "badge": "New",
+    "rating": 4.6,
+    "reviewCount": 95,
+    "stock": 15,
+    "createdAt": "2026-05-23T05:50:33.498Z",
+    "updatedAt": "2026-05-23T05:50:33.498Z"
+  },
+  {
+    "_id": "1307ca0a4cee4537e3076d87",
+    "title": "Puff Sleeve Top",
+    "subTitle": "Puff Sleeve Top",
+    "brand": "Shopique",
+    "collection": "Women's Fashion",
+    "category": "T-shirts",
+    "description": "Puff Sleeve Top from Shopique — quality fashion for every occasion.",
+    "price": 999,
+    "images": [
+      "https://images.unsplash.com/photo-1564257631407-4deb1f99d992?w=400&q=80"
+    ],
+    "badge": "",
+    "rating": 4.4,
+    "reviewCount": 71,
+    "stock": 15,
+    "createdAt": "2026-05-23T05:50:33.519Z",
+    "updatedAt": "2026-05-23T05:50:33.519Z"
+  },
+  {
+    "_id": "b88d3797569121b6db112ea0",
+    "title": "Kids Cartoon Tee",
+    "subTitle": "Kids Cartoon Tee",
+    "brand": "Shopique",
+    "collection": "Kids' Fashion",
+    "category": "T-shirts",
+    "description": "Kids Cartoon Tee from Shopique — quality fashion for every occasion.",
+    "price": 549,
+    "images": [
+      "https://images.unsplash.com/photo-1519457431-44ccd64a579b?w=400&q=80"
+    ],
+    "badge": "New",
+    "rating": 4.5,
+    "reviewCount": 44,
+    "stock": 15,
+    "createdAt": "2026-05-23T05:50:33.542Z",
+    "updatedAt": "2026-05-23T05:50:33.542Z"
+  },
+  {
+    "_id": "b90d2c740da2fabb51cda891",
+    "title": "Kids Striped Tee",
+    "subTitle": "Kids Striped Tee",
+    "brand": "Shopique",
+    "collection": "Kids' Fashion",
+    "category": "T-shirts",
+    "description": "Kids Striped Tee from Shopique — quality fashion for every occasion.",
+    "price": 499,
+    "images": [
+      "https://images.unsplash.com/photo-1622290291468-a28f7a7dc6a8?w=400&q=80"
+    ],
+    "badge": "",
+    "rating": 4.2,
+    "reviewCount": 29,
+    "stock": 15,
+    "createdAt": "2026-05-23T05:50:33.565Z",
+    "updatedAt": "2026-05-23T05:50:33.565Z"
+  },
+  {
+    "_id": "80e7d41d99138797e991c5ff",
+    "title": "Kids Dinosaur Tee",
+    "subTitle": "Kids Dinosaur Tee",
+    "brand": "Shopique",
+    "collection": "Kids' Fashion",
+    "category": "T-shirts",
+    "description": "Kids Dinosaur Tee from Shopique — quality fashion for every occasion.",
+    "price": 599,
+    "images": [
+      "https://images.unsplash.com/photo-1471286174890-9c112ffca5b4?w=400&q=80"
+    ],
+    "badge": "Hot",
+    "rating": 4.6,
+    "reviewCount": 62,
+    "stock": 15,
+    "createdAt": "2026-05-23T05:50:33.587Z",
+    "updatedAt": "2026-05-23T05:50:33.587Z"
+  },
+  {
+    "_id": "48fd0ace6d282e2923e682c0",
+    "title": "Pocket Square Tee",
+    "subTitle": "Pocket Square Tee",
+    "brand": "Shopique",
+    "collection": "Men's Fashion",
+    "category": "T-shirts",
+    "description": "Pocket Square Tee from Shopique — quality fashion for every occasion.",
+    "price": 849,
+    "images": [
+      "https://images.unsplash.com/photo-1598033129183-c4f50c736f10?w=400&q=80"
+    ],
+    "badge": "Sale",
+    "rating": 4.3,
+    "reviewCount": 55,
+    "stock": 15,
+    "createdAt": "2026-05-23T05:50:33.607Z",
+    "updatedAt": "2026-05-23T05:50:33.607Z"
+  },
+  {
+    "_id": "fe8f0f7d600710bb3381a855",
+    "title": "Athletic Dry-Fit Tee",
+    "subTitle": "Athletic Dry-Fit Tee",
+    "brand": "Shopique",
+    "collection": "Men's Fashion",
+    "category": "T-shirts",
+    "description": "Athletic Dry-Fit Tee from Shopique — quality fashion for every occasion.",
+    "price": 1299,
+    "images": [
+      "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=400&q=80"
+    ],
+    "badge": "New",
+    "rating": 4.7,
+    "reviewCount": 118,
+    "stock": 15,
+    "createdAt": "2026-05-23T05:50:33.631Z",
+    "updatedAt": "2026-05-23T05:50:33.631Z"
+  },
+  {
+    "_id": "56eebf8f05b81f15131cc0ea",
+    "title": "Lace Trim Cami Top",
+    "subTitle": "Lace Trim Cami Top",
+    "brand": "Shopique",
+    "collection": "Women's Fashion",
+    "category": "T-shirts",
+    "description": "Lace Trim Cami Top from Shopique — quality fashion for every occasion.",
+    "price": 849,
+    "images": [
+      "https://images.unsplash.com/photo-1544441893-675973e31985?w=400&q=80"
+    ],
+    "badge": "",
+    "rating": 4.2,
+    "reviewCount": 48,
+    "stock": 15,
+    "createdAt": "2026-05-23T05:50:33.656Z",
+    "updatedAt": "2026-05-23T05:50:33.656Z"
+  },
+  {
+    "_id": "602b3d90ca5bb9bb34557533",
+    "title": "Slim Fit Blue Jeans",
+    "subTitle": "Slim Fit Blue Jeans",
+    "brand": "Shopique",
+    "collection": "Men's Fashion",
+    "category": "Denim",
+    "description": "Slim Fit Blue Jeans from Shopique — quality fashion for every occasion.",
+    "price": 1999,
+    "images": [
+      "https://images.unsplash.com/photo-1473966968600-fa801b869a1a?w=400&q=80"
+    ],
+    "badge": "New",
+    "rating": 4.6,
+    "reviewCount": 143,
+    "stock": 15,
+    "createdAt": "2026-05-23T05:50:33.677Z",
+    "updatedAt": "2026-05-23T05:50:33.677Z"
+  },
+  {
+    "_id": "91f3454bf18957f1207fb886",
+    "title": "High Waist Mom Jeans",
+    "subTitle": "High Waist Mom Jeans",
+    "brand": "Shopique",
+    "collection": "Women's Fashion",
+    "category": "Denim",
+    "description": "High Waist Mom Jeans from Shopique — quality fashion for every occasion.",
+    "price": 2299,
+    "images": [
+      "https://images.unsplash.com/photo-1541099649105-f69ad21f3246?w=400&q=80"
+    ],
+    "badge": "Hot",
+    "rating": 4.7,
+    "reviewCount": 167,
+    "stock": 15,
+    "createdAt": "2026-05-23T05:50:33.700Z",
+    "updatedAt": "2026-05-23T05:50:33.700Z"
+  },
+  {
+    "_id": "3f7de643f6017785d43a01d6",
+    "title": "Ripped Skinny Jeans",
+    "subTitle": "Ripped Skinny Jeans",
+    "brand": "Shopique",
+    "collection": "Women's Fashion",
+    "category": "Denim",
+    "description": "Ripped Skinny Jeans from Shopique — quality fashion for every occasion.",
+    "price": 1899,
+    "images": [
+      "https://images.unsplash.com/photo-1582552938357-32b906df40cb?w=400&q=80"
+    ],
+    "badge": "Sale",
+    "rating": 4.4,
+    "reviewCount": 112,
+    "stock": 15,
+    "createdAt": "2026-05-23T05:50:33.720Z",
+    "updatedAt": "2026-05-23T05:50:33.720Z"
+  },
+  {
+    "_id": "3c19aa36c1a3efe9d73f2805",
+    "title": "Wide Leg Jeans",
+    "subTitle": "Wide Leg Jeans",
+    "brand": "Shopique",
+    "collection": "Women's Fashion",
+    "category": "Denim",
+    "description": "Wide Leg Jeans from Shopique — quality fashion for every occasion.",
+    "price": 2499,
+    "images": [
+      "https://images.unsplash.com/photo-1598554747436-c9293d6a588f?w=400&q=80"
+    ],
+    "badge": "New",
+    "rating": 4.5,
+    "reviewCount": 89,
+    "stock": 15,
+    "createdAt": "2026-05-23T05:50:33.740Z",
+    "updatedAt": "2026-05-23T05:50:33.740Z"
+  },
+  {
+    "_id": "b6e30ab32feb39958a07609b",
+    "title": "Cargo Denim Jeans",
+    "subTitle": "Cargo Denim Jeans",
+    "brand": "Shopique",
+    "collection": "Men's Fashion",
+    "category": "Denim",
+    "description": "Cargo Denim Jeans from Shopique — quality fashion for every occasion.",
+    "price": 2199,
+    "images": [
+      "https://images.unsplash.com/photo-1624378439575-d8705ad7ae80?w=400&q=80"
+    ],
+    "badge": "",
+    "rating": 4.3,
+    "reviewCount": 74,
+    "stock": 15,
+    "createdAt": "2026-05-23T05:50:33.763Z",
+    "updatedAt": "2026-05-23T05:50:33.763Z"
+  },
+  {
+    "_id": "3707a81bd815fe26ca8588ee",
+    "title": "Denim Shorts Women",
+    "subTitle": "Denim Shorts Women",
+    "brand": "Shopique",
+    "collection": "Women's Fashion",
+    "category": "Denim",
+    "description": "Denim Shorts Women from Shopique — quality fashion for every occasion.",
+    "price": 1299,
+    "images": [
+      "https://images.unsplash.com/photo-1591369822096-ffd140ec948f?w=400&q=80"
+    ],
+    "badge": "Sale",
+    "rating": 4.2,
+    "reviewCount": 58,
+    "stock": 15,
+    "createdAt": "2026-05-23T05:50:33.784Z",
+    "updatedAt": "2026-05-23T05:50:33.784Z"
+  },
+  {
+    "_id": "56cb029b01bd4a0f664c74e5",
+    "title": "Denim Shorts Men",
+    "subTitle": "Denim Shorts Men",
+    "brand": "Shopique",
+    "collection": "Men's Fashion",
+    "category": "Denim",
+    "description": "Denim Shorts Men from Shopique — quality fashion for every occasion.",
+    "price": 1199,
+    "images": [
+      "https://images.unsplash.com/photo-1565084888279-aca607bb8427?w=400&q=80"
+    ],
+    "badge": "",
+    "rating": 4.1,
+    "reviewCount": 45,
+    "stock": 15,
+    "createdAt": "2026-05-23T05:50:33.805Z",
+    "updatedAt": "2026-05-23T05:50:33.805Z"
+  },
+  {
+    "_id": "41ff200e136b83bfde75d905",
+    "title": "Boyfriend Jeans",
+    "subTitle": "Boyfriend Jeans",
+    "brand": "Shopique",
+    "collection": "Women's Fashion",
+    "category": "Denim",
+    "description": "Boyfriend Jeans from Shopique — quality fashion for every occasion.",
+    "price": 2099,
+    "images": [
+      "https://images.unsplash.com/photo-1604176424472-9a0d4c086106?w=400&q=80"
+    ],
+    "badge": "Hot",
+    "rating": 4.6,
+    "reviewCount": 131,
+    "stock": 15,
+    "createdAt": "2026-05-23T05:50:33.826Z",
+    "updatedAt": "2026-05-23T05:50:33.826Z"
+  },
+  {
+    "_id": "14939930a8c7bfcf94af7798",
+    "title": "Straight Cut Jeans",
+    "subTitle": "Straight Cut Jeans",
+    "brand": "Shopique",
+    "collection": "Men's Fashion",
+    "category": "Denim",
+    "description": "Straight Cut Jeans from Shopique — quality fashion for every occasion.",
+    "price": 1799,
+    "images": [
+      "https://images.unsplash.com/photo-1542272604-787c3835535d?w=400&q=80"
+    ],
+    "badge": "New",
+    "rating": 4.4,
+    "reviewCount": 86,
+    "stock": 15,
+    "createdAt": "2026-05-23T05:50:33.855Z",
+    "updatedAt": "2026-05-23T05:50:33.855Z"
+  },
+  {
+    "_id": "4d76a7a923fd1625adc12427",
+    "title": "Flared Denim",
+    "subTitle": "Flared Denim",
+    "brand": "Shopique",
+    "collection": "Women's Fashion",
+    "category": "Denim",
+    "description": "Flared Denim from Shopique — quality fashion for every occasion.",
+    "price": 2399,
+    "images": [
+      "https://images.unsplash.com/photo-1603217192634-61068e4d4bf9?w=400&q=80"
+    ],
+    "badge": "",
+    "rating": 4.5,
+    "reviewCount": 97,
+    "stock": 15,
+    "createdAt": "2026-05-23T05:50:33.875Z",
+    "updatedAt": "2026-05-23T05:50:33.875Z"
+  },
+  {
+    "_id": "b1074eb278b1c46afea811af",
+    "title": "Denim Overalls Women",
+    "subTitle": "Denim Overalls Women",
+    "brand": "Shopique",
+    "collection": "Women's Fashion",
+    "category": "Denim",
+    "description": "Denim Overalls Women from Shopique — quality fashion for every occasion.",
+    "price": 2699,
+    "images": [
+      "https://images.unsplash.com/photo-1509631179647-0177331693ae?w=400&q=80"
+    ],
+    "badge": "New",
+    "rating": 4.7,
+    "reviewCount": 124,
+    "stock": 15,
+    "createdAt": "2026-05-23T05:50:33.899Z",
+    "updatedAt": "2026-05-23T05:50:33.899Z"
+  },
+  {
+    "_id": "d82f22d2b7a8914da91d8c4e",
+    "title": "Denim Overalls Men",
+    "subTitle": "Denim Overalls Men",
+    "brand": "Shopique",
+    "collection": "Men's Fashion",
+    "category": "Denim",
+    "description": "Denim Overalls Men from Shopique — quality fashion for every occasion.",
+    "price": 2499,
+    "images": [
+      "https://images.unsplash.com/photo-1516826957135-700dedea698c?w=400&q=80"
+    ],
+    "badge": "",
+    "rating": 4.3,
+    "reviewCount": 61,
+    "stock": 15,
+    "createdAt": "2026-05-23T05:50:33.922Z",
+    "updatedAt": "2026-05-23T05:50:33.922Z"
+  },
+  {
+    "_id": "0213d139d70af4321f0f6209",
+    "title": "Acid Wash Jeans",
+    "subTitle": "Acid Wash Jeans",
+    "brand": "Shopique",
+    "collection": "Men's Fashion",
+    "category": "Denim",
+    "description": "Acid Wash Jeans from Shopique — quality fashion for every occasion.",
+    "price": 1999,
+    "images": [
+      "https://images.unsplash.com/photo-1475178626620-a4d074967452?w=400&q=80"
+    ],
+    "badge": "Hot",
+    "rating": 4.4,
+    "reviewCount": 78,
+    "stock": 15,
+    "createdAt": "2026-05-23T05:50:33.947Z",
+    "updatedAt": "2026-05-23T05:50:33.947Z"
+  },
+  {
+    "_id": "0a7ebe53f1a1c2115691a580",
+    "title": "Kids Denim Jeans",
+    "subTitle": "Kids Denim Jeans",
+    "brand": "Shopique",
+    "collection": "Kids' Fashion",
+    "category": "Denim",
+    "description": "Kids Denim Jeans from Shopique — quality fashion for every occasion.",
+    "price": 899,
+    "images": [
+      "https://images.unsplash.com/photo-1519238263530-99bdd11df2ea?w=400&q=80"
+    ],
+    "badge": "New",
+    "rating": 4.3,
+    "reviewCount": 37,
+    "stock": 15,
+    "createdAt": "2026-05-23T05:50:33.968Z",
+    "updatedAt": "2026-05-23T05:50:33.968Z"
+  },
+  {
+    "_id": "5b0aa88060b6982cc3508f9a",
+    "title": "Kids Cargo Denim Shorts",
+    "subTitle": "Kids Cargo Denim Shorts",
+    "brand": "Shopique",
+    "collection": "Kids' Fashion",
+    "category": "Denim",
+    "description": "Kids Cargo Denim Shorts from Shopique — quality fashion for every occasion.",
+    "price": 749,
+    "images": [
+      "https://images.unsplash.com/photo-1622290291468-a28f7a7dc6a8?w=400&q=80"
+    ],
+    "badge": "",
+    "rating": 4.1,
+    "reviewCount": 24,
+    "stock": 15,
+    "createdAt": "2026-05-23T05:50:33.988Z",
+    "updatedAt": "2026-05-23T05:50:33.988Z"
+  },
+  {
+    "_id": "d3598f67b27c4ca64aab7990",
+    "title": "Denim Mini Skirt",
+    "subTitle": "Denim Mini Skirt",
+    "brand": "Shopique",
+    "collection": "Women's Fashion",
+    "category": "Denim",
+    "description": "Denim Mini Skirt from Shopique — quality fashion for every occasion.",
+    "price": 1499,
+    "images": [
+      "/uploads/1779527298134-930035800.jpg",
+      "https://images.unsplash.com/photo-1583496661160-fb5974ca0e8e?w=400&q=80"
+    ],
+    "badge": "Sale",
+    "rating": 4.5,
+    "reviewCount": 103,
+    "stock": 15,
+    "createdAt": "2026-05-23T05:50:34.009Z",
+    "updatedAt": "2026-05-23T09:08:18.146Z"
+  },
+  {
+    "_id": "18a2141e90a60cf231771457",
+    "title": "Denim Midi Skirt",
+    "subTitle": "Denim Midi Skirt",
+    "brand": "Shopique",
+    "collection": "Women's Fashion",
+    "category": "Denim",
+    "description": "Denim Midi Skirt from Shopique — quality fashion for every occasion.",
+    "price": 1699,
+    "images": [
+      "https://images.unsplash.com/photo-1434389677669-e08b4cac3105?w=400&q=80"
+    ],
+    "badge": "Hot",
+    "rating": 4.4,
+    "reviewCount": 88,
+    "stock": 15,
+    "createdAt": "2026-05-23T05:50:34.033Z",
+    "updatedAt": "2026-05-23T05:50:34.033Z"
+  },
+  {
+    "_id": "1c25a8acdec892fd332b73e9",
+    "title": "Distressed Jeans",
+    "subTitle": "Distressed Jeans",
+    "brand": "Shopique",
+    "collection": "Men's Fashion",
+    "category": "Denim",
+    "description": "Distressed Jeans from Shopique — quality fashion for every occasion.",
+    "price": 2099,
+    "images": [
+      "https://images.unsplash.com/photo-1473966968600-fa801b869a1a?w=400&q=80"
+    ],
+    "badge": "New",
+    "rating": 4.6,
+    "reviewCount": 115,
+    "stock": 15,
+    "createdAt": "2026-05-23T05:50:34.053Z",
+    "updatedAt": "2026-05-23T05:50:34.053Z"
+  },
+  {
+    "_id": "35dc9af8feaf7ee71bcc1579",
+    "title": "Tapered Jeans",
+    "subTitle": "Tapered Jeans",
+    "brand": "Shopique",
+    "collection": "Men's Fashion",
+    "category": "Denim",
+    "description": "Tapered Jeans from Shopique — quality fashion for every occasion.",
+    "price": 1899,
+    "images": [
+      "https://images.unsplash.com/photo-1542272604-787c3835535d?w=400&q=80"
+    ],
+    "badge": "",
+    "rating": 4.3,
+    "reviewCount": 69,
+    "stock": 15,
+    "createdAt": "2026-05-23T05:50:34.074Z",
+    "updatedAt": "2026-05-23T05:50:34.074Z"
+  },
+  {
+    "_id": "81db98faee769903d8c33e02",
+    "title": "Denim Jumpsuit",
+    "subTitle": "Denim Jumpsuit",
+    "brand": "Shopique",
+    "collection": "Women's Fashion",
+    "category": "Denim",
+    "description": "Denim Jumpsuit from Shopique — quality fashion for every occasion.",
+    "price": 2999,
+    "images": [
+      "https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=400&q=80"
+    ],
+    "badge": "Hot",
+    "rating": 4.8,
+    "reviewCount": 148,
+    "stock": 15,
+    "createdAt": "2026-05-23T05:50:34.099Z",
+    "updatedAt": "2026-05-23T05:50:34.099Z"
+  },
+  {
+    "_id": "e3bc987dae5a0e372a483e65",
+    "title": "Patchwork Jeans",
+    "subTitle": "Patchwork Jeans",
+    "brand": "Shopique",
+    "collection": "Women's Fashion",
+    "category": "Denim",
+    "description": "Patchwork Jeans from Shopique — quality fashion for every occasion.",
+    "price": 2299,
+    "images": [
+      "https://images.unsplash.com/photo-1603217192634-61068e4d4bf9?w=400&q=80"
+    ],
+    "badge": "New",
+    "rating": 4.5,
+    "reviewCount": 92,
+    "stock": 15,
+    "createdAt": "2026-05-23T05:50:34.121Z",
+    "updatedAt": "2026-05-23T05:50:34.121Z"
+  },
+  {
+    "_id": "697eff584c3ce9244d9ee155",
+    "title": "Puffer Jacket Black",
+    "subTitle": "Puffer Jacket Black",
+    "brand": "Shopique",
+    "collection": "Men's Fashion",
+    "category": "Jackets",
+    "description": "Puffer Jacket Black from Shopique — quality fashion for every occasion.",
+    "price": 4499,
+    "images": [
+      "https://images.unsplash.com/photo-1578587018452-892bacefd3f2?w=400&q=80"
+    ],
+    "badge": "New",
+    "rating": 4.8,
+    "reviewCount": 163,
+    "stock": 15,
+    "createdAt": "2026-05-23T05:50:34.141Z",
+    "updatedAt": "2026-05-23T05:50:34.141Z"
+  },
+  {
+    "_id": "f5dd8f9a89f166060fb3ffd2",
+    "title": "Bomber Jacket Olive",
+    "subTitle": "Bomber Jacket Olive",
+    "brand": "Shopique",
+    "collection": "Men's Fashion",
+    "category": "Jackets",
+    "description": "Bomber Jacket Olive from Shopique — quality fashion for every occasion.",
+    "price": 3699,
+    "images": [
+      "https://images.unsplash.com/photo-1520975954732-35dd22299614?w=400&q=80"
+    ],
+    "badge": "Hot",
+    "rating": 4.7,
+    "reviewCount": 141,
+    "stock": 15,
+    "createdAt": "2026-05-23T05:50:34.165Z",
+    "updatedAt": "2026-05-23T05:50:34.165Z"
+  },
+  {
+    "_id": "b8b2624bf1bb94477f3da360",
+    "title": "Leather Biker Jacket",
+    "subTitle": "Leather Biker Jacket",
+    "brand": "Shopique",
+    "collection": "Men's Fashion",
+    "category": "Jackets",
+    "description": "Leather Biker Jacket from Shopique — quality fashion for every occasion.",
+    "price": 5999,
+    "images": [
+      "https://images.unsplash.com/photo-1551028719-00167b16eac5?w=400&q=80"
+    ],
+    "badge": "Sale",
+    "rating": 4.9,
+    "reviewCount": 189,
+    "stock": 15,
+    "createdAt": "2026-05-23T05:50:34.186Z",
+    "updatedAt": "2026-05-23T05:50:34.186Z"
+  },
+  {
+    "_id": "cf37d4cb1117c830e2668ecc",
+    "title": "Denim Jacket Women",
+    "subTitle": "Denim Jacket Women",
+    "brand": "Shopique",
+    "collection": "Women's Fashion",
+    "category": "Jackets",
+    "description": "Denim Jacket Women from Shopique — quality fashion for every occasion.",
+    "price": 2799,
+    "images": [
+      "https://images.unsplash.com/photo-1548126032-079a0fb0099d?w=400&q=80"
+    ],
+    "badge": "New",
+    "rating": 4.5,
+    "reviewCount": 107,
+    "stock": 15,
+    "createdAt": "2026-05-23T05:50:34.208Z",
+    "updatedAt": "2026-05-23T05:50:34.208Z"
+  },
+  {
+    "_id": "ea8ccd9d1a2dbec08beb6741",
+    "title": "Windbreaker Jacket",
+    "subTitle": "Windbreaker Jacket",
+    "brand": "Shopique",
+    "collection": "Men's Fashion",
+    "category": "Jackets",
+    "description": "Windbreaker Jacket from Shopique — quality fashion for every occasion.",
+    "price": 2999,
+    "images": [
+      "https://images.unsplash.com/photo-1591047139829-d91aecb6caea?w=400&q=80"
+    ],
+    "badge": "",
+    "rating": 4.4,
+    "reviewCount": 83,
+    "stock": 15,
+    "createdAt": "2026-05-23T05:50:34.232Z",
+    "updatedAt": "2026-05-23T05:50:34.232Z"
+  },
+  {
+    "_id": "2cdea29cd637e2bee881136a",
+    "title": "Blazer Women",
+    "subTitle": "Blazer Women",
+    "brand": "Shopique",
+    "collection": "Women's Fashion",
+    "category": "Jackets",
+    "description": "Blazer Women from Shopique — quality fashion for every occasion.",
+    "price": 3499,
+    "images": [
+      "https://images.unsplash.com/photo-1591047139829-d91aecb6caea?w=400&q=80"
+    ],
+    "badge": "Hot",
+    "rating": 4.6,
+    "reviewCount": 124,
+    "stock": 15,
+    "createdAt": "2026-05-23T05:50:34.254Z",
+    "updatedAt": "2026-05-23T05:50:34.254Z"
+  },
+  {
+    "_id": "c90d43fafddcda765d504a78",
+    "title": "Blazer Men",
+    "subTitle": "Blazer Men",
+    "brand": "Shopique",
+    "collection": "Men's Fashion",
+    "category": "Jackets",
+    "description": "Blazer Men from Shopique — quality fashion for every occasion.",
+    "price": 3999,
+    "images": [
+      "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&q=80"
+    ],
+    "badge": "New",
+    "rating": 4.7,
+    "reviewCount": 136,
+    "stock": 15,
+    "createdAt": "2026-05-23T05:50:34.275Z",
+    "updatedAt": "2026-05-23T05:50:34.275Z"
+  },
+  {
+    "_id": "a4ae1a14284bb25f93820c76",
+    "title": "Puffer Jacket Pink",
+    "subTitle": "Puffer Jacket Pink",
+    "brand": "Shopique",
+    "collection": "Women's Fashion",
+    "category": "Jackets",
+    "description": "Puffer Jacket Pink from Shopique — quality fashion for every occasion.",
+    "price": 3999,
+    "images": [
+      "https://images.unsplash.com/photo-1578587018452-892bacefd3f2?w=400&q=80"
+    ],
+    "badge": "",
+    "rating": 4.5,
+    "reviewCount": 98,
+    "stock": 15,
+    "createdAt": "2026-05-23T05:50:34.299Z",
+    "updatedAt": "2026-05-23T05:50:34.299Z"
+  },
+  {
+    "_id": "023507f43e04dc2dea8eb845",
+    "title": "Track Jacket",
+    "subTitle": "Track Jacket",
+    "brand": "Shopique",
+    "collection": "Men's Fashion",
+    "category": "Jackets",
+    "description": "Track Jacket from Shopique — quality fashion for every occasion.",
+    "price": 1999,
+    "images": [
+      "https://images.unsplash.com/photo-1556821840-3a63f15732ce?w=400&q=80"
+    ],
+    "badge": "Sale",
+    "rating": 4.3,
+    "reviewCount": 67,
+    "stock": 15,
+    "createdAt": "2026-05-23T05:50:34.331Z",
+    "updatedAt": "2026-05-23T05:50:34.331Z"
+  },
+  {
+    "_id": "15f80748919be04379c8cf8c",
+    "title": "Cropped Jacket Women",
+    "subTitle": "Cropped Jacket Women",
+    "brand": "Shopique",
+    "collection": "Women's Fashion",
+    "category": "Jackets",
+    "description": "Cropped Jacket Women from Shopique — quality fashion for every occasion.",
+    "price": 2299,
+    "images": [
+      "https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=400&q=80"
+    ],
+    "badge": "Hot",
+    "rating": 4.6,
+    "reviewCount": 112,
+    "stock": 15,
+    "createdAt": "2026-05-23T05:50:34.357Z",
+    "updatedAt": "2026-05-23T05:50:34.357Z"
+  },
+  {
+    "_id": "a047a35abc9c9520a051a01f",
+    "title": "Varsity Jacket",
+    "subTitle": "Varsity Jacket",
+    "brand": "Shopique",
+    "collection": "Men's Fashion",
+    "category": "Jackets",
+    "description": "Varsity Jacket from Shopique — quality fashion for every occasion.",
+    "price": 3299,
+    "images": [
+      "https://images.unsplash.com/photo-1520975954732-35dd22299614?w=400&q=80"
+    ],
+    "badge": "New",
+    "rating": 4.8,
+    "reviewCount": 154,
+    "stock": 15,
+    "createdAt": "2026-05-23T05:50:34.385Z",
+    "updatedAt": "2026-05-23T05:50:34.385Z"
+  },
+  {
+    "_id": "20a53bd15fd9ff375a5ebecb",
+    "title": "Sherpa Jacket",
+    "subTitle": "Sherpa Jacket",
+    "brand": "Shopique",
+    "collection": "Men's Fashion",
+    "category": "Jackets",
+    "description": "Sherpa Jacket from Shopique — quality fashion for every occasion.",
+    "price": 3799,
+    "images": [
+      "https://images.unsplash.com/photo-1544022613-e87ca75a784a?w=400&q=80"
+    ],
+    "badge": "",
+    "rating": 4.6,
+    "reviewCount": 119,
+    "stock": 15,
+    "createdAt": "2026-05-23T05:50:34.405Z",
+    "updatedAt": "2026-05-23T05:50:34.405Z"
+  },
+  {
+    "_id": "708353758c091eb26c15db5a",
+    "title": "Faux Leather Jacket Women",
+    "subTitle": "Faux Leather Jacket Women",
+    "brand": "Shopique",
+    "collection": "Women's Fashion",
+    "category": "Jackets",
+    "description": "Faux Leather Jacket Women from Shopique — quality fashion for every occasion.",
+    "price": 3299,
+    "images": [
+      "https://images.unsplash.com/photo-1548126032-079a0fb0099d?w=400&q=80"
+    ],
+    "badge": "Sale",
+    "rating": 4.5,
+    "reviewCount": 103,
+    "stock": 15,
+    "createdAt": "2026-05-23T05:50:34.429Z",
+    "updatedAt": "2026-05-23T05:50:34.429Z"
+  },
+  {
+    "_id": "867209720ca97ba2e3ab4a67",
+    "title": "Rain Jacket",
+    "subTitle": "Rain Jacket",
+    "brand": "Shopique",
+    "collection": "Men's Fashion",
+    "category": "Jackets",
+    "description": "Rain Jacket from Shopique — quality fashion for every occasion.",
+    "price": 2699,
+    "images": [
+      "https://images.unsplash.com/photo-1591047139829-d91aecb6caea?w=400&q=80"
+    ],
+    "badge": "New",
+    "rating": 4.4,
+    "reviewCount": 78,
+    "stock": 15,
+    "createdAt": "2026-05-23T05:50:34.451Z",
+    "updatedAt": "2026-05-23T05:50:34.451Z"
+  },
+  {
+    "_id": "66090bdff31734c160134c68",
+    "title": "Double Breasted Blazer Coat",
+    "subTitle": "Double Breasted Blazer Coat",
+    "brand": "Shopique",
+    "collection": "Women's Fashion",
+    "category": "Jackets",
+    "description": "Double Breasted Blazer Coat from Shopique — quality fashion for every occasion.",
+    "price": 5499,
+    "images": [
+      "https://images.unsplash.com/photo-1544022613-e87ca75a784a?w=400&q=80"
+    ],
+    "badge": "Hot",
+    "rating": 4.8,
+    "reviewCount": 167,
+    "stock": 15,
+    "createdAt": "2026-05-23T05:50:34.472Z",
+    "updatedAt": "2026-05-23T05:50:34.472Z"
+  },
+  {
+    "_id": "70e42211ebe7bd3c66591236",
+    "title": "Kids Puffer Jacket",
+    "subTitle": "Kids Puffer Jacket",
+    "brand": "Shopique",
+    "collection": "Kids' Fashion",
+    "category": "Jackets",
+    "description": "Kids Puffer Jacket from Shopique — quality fashion for every occasion.",
+    "price": 1899,
+    "images": [
+      "https://images.unsplash.com/photo-1604671801908-6f0c6a092c05?w=400&q=80"
+    ],
+    "badge": "New",
+    "rating": 4.5,
+    "reviewCount": 52,
+    "stock": 15,
+    "createdAt": "2026-05-23T05:50:34.496Z",
+    "updatedAt": "2026-05-23T05:50:34.496Z"
+  },
+  {
+    "_id": "720599a8ed490ee2e843bfad",
+    "title": "Kids Denim Jacket",
+    "subTitle": "Kids Denim Jacket",
+    "brand": "Shopique",
+    "collection": "Kids' Fashion",
+    "category": "Jackets",
+    "description": "Kids Denim Jacket from Shopique — quality fashion for every occasion.",
+    "price": 1499,
+    "images": [
+      "https://images.unsplash.com/photo-1519238263530-99bdd11df2ea?w=400&q=80"
+    ],
+    "badge": "",
+    "rating": 4.3,
+    "reviewCount": 38,
+    "stock": 15,
+    "createdAt": "2026-05-23T05:50:34.518Z",
+    "updatedAt": "2026-05-23T05:50:34.518Z"
+  },
+  {
+    "_id": "7fea8c02fd941987fc8a1052",
+    "title": "Suede Jacket Men",
+    "subTitle": "Suede Jacket Men",
+    "brand": "Shopique",
+    "collection": "Men's Fashion",
+    "category": "Jackets",
+    "description": "Suede Jacket Men from Shopique — quality fashion for every occasion.",
+    "price": 4799,
+    "images": [
+      "https://images.unsplash.com/photo-1551028719-00167b16eac5?w=400&q=80"
+    ],
+    "badge": "Hot",
+    "rating": 4.7,
+    "reviewCount": 143,
+    "stock": 15,
+    "createdAt": "2026-05-23T05:50:34.539Z",
+    "updatedAt": "2026-05-23T05:50:34.539Z"
+  },
+  {
+    "_id": "867aa0a9b78b25b98b9b2a7f",
+    "title": "Military Jacket",
+    "subTitle": "Military Jacket",
+    "brand": "Shopique",
+    "collection": "Men's Fashion",
+    "category": "Jackets",
+    "description": "Military Jacket from Shopique — quality fashion for every occasion.",
+    "price": 3599,
+    "images": [
+      "https://images.unsplash.com/photo-1520975954732-35dd22299614?w=400&q=80"
+    ],
+    "badge": "Sale",
+    "rating": 4.5,
+    "reviewCount": 96,
+    "stock": 15,
+    "createdAt": "2026-05-23T05:50:34.565Z",
+    "updatedAt": "2026-05-23T05:50:34.565Z"
+  },
+  {
+    "_id": "a409de904662712b0d9be409",
+    "title": "Quilted Jacket Women",
+    "subTitle": "Quilted Jacket Women",
+    "brand": "Shopique",
+    "collection": "Women's Fashion",
+    "category": "Jackets",
+    "description": "Quilted Jacket Women from Shopique — quality fashion for every occasion.",
+    "price": 3199,
+    "images": [
+      "https://images.unsplash.com/photo-1578587018452-892bacefd3f2?w=400&q=80"
+    ],
+    "badge": "New",
+    "rating": 4.6,
+    "reviewCount": 108,
+    "stock": 15,
+    "createdAt": "2026-05-23T05:50:34.586Z",
+    "updatedAt": "2026-05-23T05:50:34.586Z"
+  },
+  {
+    "_id": "25259345e0d305ac31dc063e",
+    "title": "Coach Jacket",
+    "subTitle": "Coach Jacket",
+    "brand": "Shopique",
+    "collection": "Men's Fashion",
+    "category": "Jackets",
+    "description": "Coach Jacket from Shopique — quality fashion for every occasion.",
+    "price": 2499,
+    "images": [
+      "https://images.unsplash.com/photo-1556821840-3a63f15732ce?w=400&q=80"
+    ],
+    "badge": "",
+    "rating": 4.4,
+    "reviewCount": 74,
+    "stock": 15,
+    "createdAt": "2026-05-23T05:50:34.608Z",
+    "updatedAt": "2026-05-23T05:50:34.608Z"
+  },
+  {
+    "_id": "b80b9d80b9f5f0f58330c33f",
+    "title": "Wool Trench Coat",
+    "subTitle": "Wool Trench Coat",
+    "brand": "Shopique",
+    "collection": "Women's Fashion",
+    "category": "Coats",
+    "description": "Wool Trench Coat from Shopique — quality fashion for every occasion.",
+    "price": 6999,
+    "images": [
+      "https://images.unsplash.com/photo-1544022613-e87ca75a784a?w=400&q=80"
+    ],
+    "badge": "New",
+    "rating": 4.9,
+    "reviewCount": 201,
+    "stock": 15,
+    "createdAt": "2026-05-23T05:50:34.632Z",
+    "updatedAt": "2026-05-23T05:50:34.632Z"
+  },
+  {
+    "_id": "94be59315fee6be7d8eb58ce",
+    "title": "Camel Overcoat",
+    "subTitle": "Camel Overcoat",
+    "brand": "Shopique",
+    "collection": "Men's Fashion",
+    "category": "Coats",
+    "description": "Camel Overcoat from Shopique — quality fashion for every occasion.",
+    "price": 7499,
+    "images": [
+      "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&q=80"
+    ],
+    "badge": "Hot",
+    "rating": 4.8,
+    "reviewCount": 178,
+    "stock": 15,
+    "createdAt": "2026-05-23T05:50:34.654Z",
+    "updatedAt": "2026-05-23T05:50:34.654Z"
+  },
+  {
+    "_id": "30d9d954362b47f017e12ff5",
+    "title": "Black Trench Coat",
+    "subTitle": "Black Trench Coat",
+    "brand": "Shopique",
+    "collection": "Women's Fashion",
+    "category": "Coats",
+    "description": "Black Trench Coat from Shopique — quality fashion for every occasion.",
+    "price": 5999,
+    "images": [
+      "https://images.unsplash.com/photo-1548126032-079a0fb0099d?w=400&q=80"
+    ],
+    "badge": "Sale",
+    "rating": 4.7,
+    "reviewCount": 156,
+    "stock": 15,
+    "createdAt": "2026-05-23T05:50:34.675Z",
+    "updatedAt": "2026-05-23T05:50:34.675Z"
+  },
+  {
+    "_id": "e6d5269834981254235f5aef",
+    "title": "Plaid Wool Coat",
+    "subTitle": "Plaid Wool Coat",
+    "brand": "Shopique",
+    "collection": "Women's Fashion",
+    "category": "Coats",
+    "description": "Plaid Wool Coat from Shopique — quality fashion for every occasion.",
+    "price": 6499,
+    "images": [
+      "https://images.unsplash.com/photo-1544022613-e87ca75a784a?w=400&q=80"
+    ],
+    "badge": "New",
+    "rating": 4.6,
+    "reviewCount": 134,
+    "stock": 15,
+    "createdAt": "2026-05-23T05:50:34.699Z",
+    "updatedAt": "2026-05-23T05:50:34.699Z"
+  },
+  {
+    "_id": "e708c58db8ba73975aa544ae",
+    "title": "Belted Wrap Coat",
+    "subTitle": "Belted Wrap Coat",
+    "brand": "Shopique",
+    "collection": "Women's Fashion",
+    "category": "Coats",
+    "description": "Belted Wrap Coat from Shopique — quality fashion for every occasion.",
+    "price": 5499,
+    "images": [
+      "https://images.unsplash.com/photo-1487222477894-8943e31ef7b2?w=400&q=80"
+    ],
+    "badge": "Hot",
+    "rating": 4.7,
+    "reviewCount": 147,
+    "stock": 15,
+    "createdAt": "2026-05-23T05:50:34.721Z",
+    "updatedAt": "2026-05-23T05:50:34.721Z"
+  },
+  {
+    "_id": "ba7f65bd1b71b05ea38837f6",
+    "title": "Men's Peacoat",
+    "subTitle": "Men's Peacoat",
+    "brand": "Shopique",
+    "collection": "Men's Fashion",
+    "category": "Coats",
+    "description": "Men's Peacoat from Shopique — quality fashion for every occasion.",
+    "price": 5999,
+    "images": [
+      "https://images.unsplash.com/photo-1516826957135-700dedea698c?w=400&q=80"
+    ],
+    "badge": "",
+    "rating": 4.6,
+    "reviewCount": 121,
+    "stock": 15,
+    "createdAt": "2026-05-23T05:50:34.745Z",
+    "updatedAt": "2026-05-23T05:50:34.745Z"
+  },
+  {
+    "_id": "ac0e0d18f44f28bcaedc493c",
+    "title": "Faux Fur Coat",
+    "subTitle": "Faux Fur Coat",
+    "brand": "Shopique",
+    "collection": "Women's Fashion",
+    "category": "Coats",
+    "description": "Faux Fur Coat from Shopique — quality fashion for every occasion.",
+    "price": 4999,
+    "images": [
+      "https://images.unsplash.com/photo-1487222477894-8943e31ef7b2?w=400&q=80"
+    ],
+    "badge": "Hot",
+    "rating": 4.8,
+    "reviewCount": 189,
+    "stock": 15,
+    "createdAt": "2026-05-23T05:50:34.767Z",
+    "updatedAt": "2026-05-23T05:50:34.767Z"
+  },
+  {
+    "_id": "3fab47aae03c2c6440f3222d",
+    "title": "Long Parka",
+    "subTitle": "Long Parka",
+    "brand": "Shopique",
+    "collection": "Men's Fashion",
+    "category": "Coats",
+    "description": "Long Parka from Shopique — quality fashion for every occasion.",
+    "price": 5299,
+    "images": [
+      "https://images.unsplash.com/photo-1544022613-e87ca75a784a?w=400&q=80"
+    ],
+    "badge": "New",
+    "rating": 4.5,
+    "reviewCount": 113,
+    "stock": 15,
+    "createdAt": "2026-05-23T05:50:34.790Z",
+    "updatedAt": "2026-05-23T05:50:34.790Z"
+  },
+  {
+    "_id": "49578d6e9b06a94e51839d4a",
+    "title": "Cashmere Coat",
+    "subTitle": "Cashmere Coat",
+    "brand": "Shopique",
+    "collection": "Women's Fashion",
+    "category": "Coats",
+    "description": "Cashmere Coat from Shopique — quality fashion for every occasion.",
+    "price": 8999,
+    "images": [
+      "https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=400&q=80"
+    ],
+    "badge": "Sale",
+    "rating": 4.9,
+    "reviewCount": 214,
+    "stock": 15,
+    "createdAt": "2026-05-23T05:50:34.818Z",
+    "updatedAt": "2026-05-23T05:50:34.818Z"
+  },
+  {
+    "_id": "ce8d06a608177a0e386d9d13",
+    "title": "Trench Coat Men",
+    "subTitle": "Trench Coat Men",
+    "brand": "Shopique",
+    "collection": "Men's Fashion",
+    "category": "Coats",
+    "description": "Trench Coat Men from Shopique — quality fashion for every occasion.",
+    "price": 6299,
+    "images": [
+      "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&q=80"
+    ],
+    "badge": "",
+    "rating": 4.7,
+    "reviewCount": 138,
+    "stock": 15,
+    "createdAt": "2026-05-23T05:50:34.862Z",
+    "updatedAt": "2026-05-23T05:50:34.862Z"
+  },
+  {
+    "_id": "987cf74411c611f0f6dc6659",
+    "title": "Checked Coat Women",
+    "subTitle": "Checked Coat Women",
+    "brand": "Shopique",
+    "collection": "Women's Fashion",
+    "category": "Coats",
+    "description": "Checked Coat Women from Shopique — quality fashion for every occasion.",
+    "price": 5799,
+    "images": [
+      "https://images.unsplash.com/photo-1544022613-e87ca75a784a?w=400&q=80"
+    ],
+    "badge": "New",
+    "rating": 4.6,
+    "reviewCount": 127,
+    "stock": 15,
+    "createdAt": "2026-05-23T05:50:34.898Z",
+    "updatedAt": "2026-05-23T05:50:34.898Z"
+  },
+  {
+    "_id": "84fc90714358cae15ba92420",
+    "title": "Waterproof Parka",
+    "subTitle": "Waterproof Parka",
+    "brand": "Shopique",
+    "collection": "Men's Fashion",
+    "category": "Coats",
+    "description": "Waterproof Parka from Shopique — quality fashion for every occasion.",
+    "price": 4799,
+    "images": [
+      "https://images.unsplash.com/photo-1551028719-00167b16eac5?w=400&q=80"
+    ],
+    "badge": "Hot",
+    "rating": 4.5,
+    "reviewCount": 104,
+    "stock": 15,
+    "createdAt": "2026-05-23T05:50:34.930Z",
+    "updatedAt": "2026-05-23T05:50:34.930Z"
+  },
+  {
+    "_id": "4d7c7923c65fd82eb38f1396",
+    "title": "Cropped Wool Coat",
+    "subTitle": "Cropped Wool Coat",
+    "brand": "Shopique",
+    "collection": "Women's Fashion",
+    "category": "Coats",
+    "description": "Cropped Wool Coat from Shopique — quality fashion for every occasion.",
+    "price": 4999,
+    "images": [
+      "https://images.unsplash.com/photo-1548126032-079a0fb0099d?w=400&q=80"
+    ],
+    "badge": "",
+    "rating": 4.4,
+    "reviewCount": 89,
+    "stock": 15,
+    "createdAt": "2026-05-23T05:50:34.963Z",
+    "updatedAt": "2026-05-23T05:50:34.963Z"
+  },
+  {
+    "_id": "169291c091a095fc4b8d9cda",
+    "title": "Duffle Coat",
+    "subTitle": "Duffle Coat",
+    "brand": "Shopique",
+    "collection": "Men's Fashion",
+    "category": "Coats",
+    "description": "Duffle Coat from Shopique — quality fashion for every occasion.",
+    "price": 5499,
+    "images": [
+      "https://images.unsplash.com/photo-1544022613-e87ca75a784a?w=400&q=80"
+    ],
+    "badge": "Sale",
+    "rating": 4.6,
+    "reviewCount": 116,
+    "stock": 15,
+    "createdAt": "2026-05-23T05:50:34.992Z",
+    "updatedAt": "2026-05-23T05:50:34.992Z"
+  },
+  {
+    "_id": "2153f8c33d16c0b9296563a8",
+    "title": "Fleece Lined Coat",
+    "subTitle": "Fleece Lined Coat",
+    "brand": "Shopique",
+    "collection": "Men's Fashion",
+    "category": "Coats",
+    "description": "Fleece Lined Coat from Shopique — quality fashion for every occasion.",
+    "price": 4299,
+    "images": [
+      "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&q=80"
+    ],
+    "badge": "New",
+    "rating": 4.4,
+    "reviewCount": 93,
+    "stock": 15,
+    "createdAt": "2026-05-23T05:50:35.019Z",
+    "updatedAt": "2026-05-23T05:50:35.019Z"
+  },
+  {
+    "_id": "c9382a5538942503fd6245b7",
+    "title": "Pastel Pink Coat",
+    "subTitle": "Pastel Pink Coat",
+    "brand": "Shopique",
+    "collection": "Women's Fashion",
+    "category": "Coats",
+    "description": "Pastel Pink Coat from Shopique — quality fashion for every occasion.",
+    "price": 5999,
+    "images": [
+      "https://images.unsplash.com/photo-1487222477894-8943e31ef7b2?w=400&q=80"
+    ],
+    "badge": "Hot",
+    "rating": 4.8,
+    "reviewCount": 172,
+    "stock": 15,
+    "createdAt": "2026-05-23T05:50:35.066Z",
+    "updatedAt": "2026-05-23T05:50:35.066Z"
+  },
+  {
+    "_id": "3f459e8f854a804d83bd6850",
+    "title": "Oversized Coat Women",
+    "subTitle": "Oversized Coat Women",
+    "brand": "Shopique",
+    "collection": "Women's Fashion",
+    "category": "Coats",
+    "description": "Oversized Coat Women from Shopique — quality fashion for every occasion.",
+    "price": 5299,
+    "images": [
+      "https://images.unsplash.com/photo-1544022613-e87ca75a784a?w=400&q=80"
+    ],
+    "badge": "",
+    "rating": 4.5,
+    "reviewCount": 108,
+    "stock": 15,
+    "createdAt": "2026-05-23T05:50:35.101Z",
+    "updatedAt": "2026-05-23T05:50:35.101Z"
+  },
+  {
+    "_id": "95cc44ef858a85e7e16aabb4",
+    "title": "Kids Winter Coat",
+    "subTitle": "Kids Winter Coat",
+    "brand": "Shopique",
+    "collection": "Kids' Fashion",
+    "category": "Coats",
+    "description": "Kids Winter Coat from Shopique — quality fashion for every occasion.",
+    "price": 2299,
+    "images": [
+      "https://images.unsplash.com/photo-1604671801908-6f0c6a092c05?w=400&q=80"
+    ],
+    "badge": "New",
+    "rating": 4.6,
+    "reviewCount": 59,
+    "stock": 15,
+    "createdAt": "2026-05-23T05:50:35.133Z",
+    "updatedAt": "2026-05-23T05:50:35.133Z"
+  },
+  {
+    "_id": "cd3f18d5c831dd5ecaa6324f",
+    "title": "Military Parka",
+    "subTitle": "Military Parka",
+    "brand": "Shopique",
+    "collection": "Men's Fashion",
+    "category": "Coats",
+    "description": "Military Parka from Shopique — quality fashion for every occasion.",
+    "price": 5799,
+    "images": [
+      "https://images.unsplash.com/photo-1551028719-00167b16eac5?w=400&q=80"
+    ],
+    "badge": "",
+    "rating": 4.7,
+    "reviewCount": 129,
+    "stock": 15,
+    "createdAt": "2026-05-23T05:50:35.157Z",
+    "updatedAt": "2026-05-23T05:50:35.157Z"
+  },
+  {
+    "_id": "c22c1faa6c1d60fdfe2c02b1",
+    "title": "Double Faced Coat",
+    "subTitle": "Double Faced Coat",
+    "brand": "Shopique",
+    "collection": "Women's Fashion",
+    "category": "Coats",
+    "description": "Double Faced Coat from Shopique — quality fashion for every occasion.",
+    "price": 7999,
+    "images": [
+      "https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=400&q=80"
+    ],
+    "badge": "Sale",
+    "rating": 4.9,
+    "reviewCount": 196,
+    "stock": 15,
+    "createdAt": "2026-05-23T05:50:35.186Z",
+    "updatedAt": "2026-05-23T05:50:35.186Z"
+  },
+  {
+    "_id": "dc46d1372ad2de3fef967766",
+    "title": "Hooded Parka Women",
+    "subTitle": "Hooded Parka Women",
+    "brand": "Shopique",
+    "collection": "Women's Fashion",
+    "category": "Coats",
+    "description": "Hooded Parka Women from Shopique — quality fashion for every occasion.",
+    "price": 4799,
+    "images": [
+      "https://images.unsplash.com/photo-1548126032-079a0fb0099d?w=400&q=80"
+    ],
+    "badge": "Hot",
+    "rating": 4.6,
+    "reviewCount": 114,
+    "stock": 15,
+    "createdAt": "2026-05-23T05:50:35.213Z",
+    "updatedAt": "2026-05-23T05:50:35.213Z"
+  },
+  {
+    "_id": "9ee8bcd2f7bc6c7a85934ed0",
+    "title": "White Sneakers Women",
+    "subTitle": "White Sneakers Women",
+    "brand": "Shopique",
+    "collection": "Women's Fashion",
+    "category": "Shoes",
+    "description": "White Sneakers Women from Shopique — quality fashion for every occasion.",
+    "price": 2999,
+    "images": [
+      "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=400&q=80"
+    ],
+    "badge": "New",
+    "rating": 4.7,
+    "reviewCount": 189,
+    "stock": 15,
+    "createdAt": "2026-05-23T05:50:35.240Z",
+    "updatedAt": "2026-05-23T05:50:35.240Z"
+  },
+  {
+    "_id": "c8c80156232c98658e6fcba0",
+    "title": "Leather Oxford Men",
+    "subTitle": "Leather Oxford Men",
+    "brand": "Shopique",
+    "collection": "Men's Fashion",
+    "category": "Shoes",
+    "description": "Leather Oxford Men from Shopique — quality fashion for every occasion.",
+    "price": 3799,
+    "images": [
+      "https://images.unsplash.com/photo-1533867617858-e7b97e060509?w=400&q=80"
+    ],
+    "badge": "Hot",
+    "rating": 4.8,
+    "reviewCount": 156,
+    "stock": 15,
+    "createdAt": "2026-05-23T05:50:35.265Z",
+    "updatedAt": "2026-05-23T05:50:35.265Z"
+  },
+  {
+    "_id": "6af5e1c877c397714c06cf72",
+    "title": "High Heel Pumps",
+    "subTitle": "High Heel Pumps",
+    "brand": "Shopique",
+    "collection": "Women's Fashion",
+    "category": "Shoes",
+    "description": "High Heel Pumps from Shopique — quality fashion for every occasion.",
+    "price": 2499,
+    "images": [
+      "https://images.unsplash.com/photo-1543163521-1bf539c55dd2?w=400&q=80"
+    ],
+    "badge": "Sale",
+    "rating": 4.5,
+    "reviewCount": 124,
+    "stock": 15,
+    "createdAt": "2026-05-23T05:50:35.291Z",
+    "updatedAt": "2026-05-23T05:50:35.291Z"
+  },
+  {
+    "_id": "af9c503166d4ab38b5889906",
+    "title": "Running Shoes Men",
+    "subTitle": "Running Shoes Men",
+    "brand": "Shopique",
+    "collection": "Men's Fashion",
+    "category": "Shoes",
+    "description": "Running Shoes Men from Shopique — quality fashion for every occasion.",
+    "price": 3299,
+    "images": [
+      "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=400&q=80"
+    ],
+    "badge": "New",
+    "rating": 4.6,
+    "reviewCount": 143,
+    "stock": 15,
+    "createdAt": "2026-05-23T05:50:35.320Z",
+    "updatedAt": "2026-05-23T05:50:35.320Z"
+  },
+  {
+    "_id": "e5c4551840ca3f5288979a55",
+    "title": "Ankle Boots Women",
+    "subTitle": "Ankle Boots Women",
+    "brand": "Shopique",
+    "collection": "Women's Fashion",
+    "category": "Shoes",
+    "description": "Ankle Boots Women from Shopique — quality fashion for every occasion.",
+    "price": 3499,
+    "images": [
+      "https://images.unsplash.com/photo-1512374382149-233c42b6a83b?w=400&q=80"
+    ],
+    "badge": "Hot",
+    "rating": 4.7,
+    "reviewCount": 167,
+    "stock": 15,
+    "createdAt": "2026-05-23T05:50:35.347Z",
+    "updatedAt": "2026-05-23T05:50:35.347Z"
+  },
+  {
+    "_id": "b00c6db8ed8d96be83c9aace",
+    "title": "Loafers Men",
+    "subTitle": "Loafers Men",
+    "brand": "Shopique",
+    "collection": "Men's Fashion",
+    "category": "Shoes",
+    "description": "Loafers Men from Shopique — quality fashion for every occasion.",
+    "price": 2799,
+    "images": [
+      "https://images.unsplash.com/photo-1533867617858-e7b97e060509?w=400&q=80"
+    ],
+    "badge": "",
+    "rating": 4.4,
+    "reviewCount": 98,
+    "stock": 15,
+    "createdAt": "2026-05-23T05:50:35.371Z",
+    "updatedAt": "2026-05-23T05:50:35.371Z"
+  },
+  {
+    "_id": "0a54267cefbfecc974fc988e",
+    "title": "Strappy Sandals",
+    "subTitle": "Strappy Sandals",
+    "brand": "Shopique",
+    "collection": "Women's Fashion",
+    "category": "Shoes",
+    "description": "Strappy Sandals from Shopique — quality fashion for every occasion.",
+    "price": 1799,
+    "images": [
+      "https://images.unsplash.com/photo-1543163521-1bf539c55dd2?w=400&q=80"
+    ],
+    "badge": "Sale",
+    "rating": 4.3,
+    "reviewCount": 77,
+    "stock": 15,
+    "createdAt": "2026-05-23T05:50:35.397Z",
+    "updatedAt": "2026-05-23T05:50:35.397Z"
+  },
+  {
+    "_id": "c215ca7c1b14fe49cc379be7",
+    "title": "Chelsea Boots Men",
+    "subTitle": "Chelsea Boots Men",
+    "brand": "Shopique",
+    "collection": "Men's Fashion",
+    "category": "Shoes",
+    "description": "Chelsea Boots Men from Shopique — quality fashion for every occasion.",
+    "price": 3999,
+    "images": [
+      "https://images.unsplash.com/photo-1512374382149-233c42b6a83b?w=400&q=80"
+    ],
+    "badge": "New",
+    "rating": 4.8,
+    "reviewCount": 178,
+    "stock": 15,
+    "createdAt": "2026-05-23T05:50:35.421Z",
+    "updatedAt": "2026-05-23T05:50:35.421Z"
+  },
+  {
+    "_id": "c4fea72d837f68a01d33f65a",
+    "title": "Platform Sneakers",
+    "subTitle": "Platform Sneakers",
+    "brand": "Shopique",
+    "collection": "Women's Fashion",
+    "category": "Shoes",
+    "description": "Platform Sneakers from Shopique — quality fashion for every occasion.",
+    "price": 2699,
+    "images": [
+      "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=400&q=80"
+    ],
+    "badge": "Hot",
+    "rating": 4.6,
+    "reviewCount": 134,
+    "stock": 15,
+    "createdAt": "2026-05-23T05:50:35.446Z",
+    "updatedAt": "2026-05-23T05:50:35.446Z"
+  },
+  {
+    "_id": "31a0489e51395a6b77f05655",
+    "title": "Slip-On Shoes",
+    "subTitle": "Slip-On Shoes",
+    "brand": "Shopique",
+    "collection": "Men's Fashion",
+    "category": "Shoes",
+    "description": "Slip-On Shoes from Shopique — quality fashion for every occasion.",
+    "price": 1499,
+    "images": [
+      "https://images.unsplash.com/photo-1533867617858-e7b97e060509?w=400&q=80"
+    ],
+    "badge": "",
+    "rating": 4.2,
+    "reviewCount": 64,
+    "stock": 15,
+    "createdAt": "2026-05-23T05:50:35.468Z",
+    "updatedAt": "2026-05-23T05:50:35.468Z"
+  },
+  {
+    "_id": "0b7f15aebfd6a2a06f364603",
+    "title": "Block Heel Boots",
+    "subTitle": "Block Heel Boots",
+    "brand": "Shopique",
+    "collection": "Women's Fashion",
+    "category": "Shoes",
+    "description": "Block Heel Boots from Shopique — quality fashion for every occasion.",
+    "price": 3199,
+    "images": [
+      "https://images.unsplash.com/photo-1543163521-1bf539c55dd2?w=400&q=80"
+    ],
+    "badge": "New",
+    "rating": 4.7,
+    "reviewCount": 151,
+    "stock": 15,
+    "createdAt": "2026-05-23T05:50:35.490Z",
+    "updatedAt": "2026-05-23T05:50:35.490Z"
+  },
+  {
+    "_id": "da26ba252ff19c66a0efc773",
+    "title": "Canvas Sneakers",
+    "subTitle": "Canvas Sneakers",
+    "brand": "Shopique",
+    "collection": "Men's Fashion",
+    "category": "Shoes",
+    "description": "Canvas Sneakers from Shopique — quality fashion for every occasion.",
+    "price": 1799,
+    "images": [
+      "https://images.unsplash.com/photo-1560769629-975ec94e6a86?w=400&q=80"
+    ],
+    "badge": "Sale",
+    "rating": 4.3,
+    "reviewCount": 87,
+    "stock": 15,
+    "createdAt": "2026-05-23T05:50:35.517Z",
+    "updatedAt": "2026-05-23T05:50:35.517Z"
+  },
+  {
+    "_id": "313a51ce4adcbdb326221646",
+    "title": "Wedge Sandals",
+    "subTitle": "Wedge Sandals",
+    "brand": "Shopique",
+    "collection": "Women's Fashion",
+    "category": "Shoes",
+    "description": "Wedge Sandals from Shopique — quality fashion for every occasion.",
+    "price": 2199,
+    "images": [
+      "https://images.unsplash.com/photo-1543163521-1bf539c55dd2?w=400&q=80"
+    ],
+    "badge": "Hot",
+    "rating": 4.5,
+    "reviewCount": 112,
+    "stock": 15,
+    "createdAt": "2026-05-23T05:50:35.551Z",
+    "updatedAt": "2026-05-23T05:50:35.551Z"
+  },
+  {
+    "_id": "0ccaa72cd41189889191b6e7",
+    "title": "Derby Shoes",
+    "subTitle": "Derby Shoes",
+    "brand": "Shopique",
+    "collection": "Men's Fashion",
+    "category": "Shoes",
+    "description": "Derby Shoes from Shopique — quality fashion for every occasion.",
+    "price": 3299,
+    "images": [
+      "https://images.unsplash.com/photo-1533867617858-e7b97e060509?w=400&q=80"
+    ],
+    "badge": "New",
+    "rating": 4.6,
+    "reviewCount": 128,
+    "stock": 15,
+    "createdAt": "2026-05-23T05:50:35.584Z",
+    "updatedAt": "2026-05-23T05:50:35.584Z"
+  },
+  {
+    "_id": "4bbd2697164e1a62b9f4240c",
+    "title": "Knee High Boots",
+    "subTitle": "Knee High Boots",
+    "brand": "Shopique",
+    "collection": "Women's Fashion",
+    "category": "Shoes",
+    "description": "Knee High Boots from Shopique — quality fashion for every occasion.",
+    "price": 4299,
+    "images": [
+      "https://images.unsplash.com/photo-1512374382149-233c42b6a83b?w=400&q=80"
+    ],
+    "badge": "",
+    "rating": 4.8,
+    "reviewCount": 173,
+    "stock": 15,
+    "createdAt": "2026-05-23T05:50:35.618Z",
+    "updatedAt": "2026-05-23T05:50:35.618Z"
+  },
+  {
+    "_id": "2e11d67a267cc15418405e32",
+    "title": "Mule Shoes Women",
+    "subTitle": "Mule Shoes Women",
+    "brand": "Shopique",
+    "collection": "Women's Fashion",
+    "category": "Shoes",
+    "description": "Mule Shoes Women from Shopique — quality fashion for every occasion.",
+    "price": 1999,
+    "images": [
+      "https://images.unsplash.com/photo-1543163521-1bf539c55dd2?w=400&q=80"
+    ],
+    "badge": "Sale",
+    "rating": 4.4,
+    "reviewCount": 93,
+    "stock": 15,
+    "createdAt": "2026-05-23T05:50:35.650Z",
+    "updatedAt": "2026-05-23T05:50:35.650Z"
+  },
+  {
+    "_id": "225b5f9f39dc2aae599cc401",
+    "title": "Kids Light-Up Shoes",
+    "subTitle": "Kids Light-Up Shoes",
+    "brand": "Shopique",
+    "collection": "Kids' Fashion",
+    "category": "Shoes",
+    "description": "Kids Light-Up Shoes from Shopique — quality fashion for every occasion.",
+    "price": 1299,
+    "images": [
+      "https://images.unsplash.com/photo-1560769629-975ec94e6a86?w=400&q=80"
+    ],
+    "badge": "New",
+    "rating": 4.7,
+    "reviewCount": 68,
+    "stock": 15,
+    "createdAt": "2026-05-23T05:50:35.701Z",
+    "updatedAt": "2026-05-23T05:50:35.701Z"
+  },
+  {
+    "_id": "8f4a0515ed0cc435211c9f66",
+    "title": "Kids Velcro Sneakers",
+    "subTitle": "Kids Velcro Sneakers",
+    "brand": "Shopique",
+    "collection": "Kids' Fashion",
+    "category": "Shoes",
+    "description": "Kids Velcro Sneakers from Shopique — quality fashion for every occasion.",
+    "price": 999,
+    "images": [
+      "https://images.unsplash.com/photo-1560769629-975ec94e6a86?w=400&q=80"
+    ],
+    "badge": "",
+    "rating": 4.5,
+    "reviewCount": 47,
+    "stock": 15,
+    "createdAt": "2026-05-23T05:50:35.740Z",
+    "updatedAt": "2026-05-23T05:50:35.740Z"
+  },
+  {
+    "_id": "5ad1ad446d936d1b53c32da6",
+    "title": "Espadrilles Women",
+    "subTitle": "Espadrilles Women",
+    "brand": "Shopique",
+    "collection": "Women's Fashion",
+    "category": "Shoes",
+    "description": "Espadrilles Women from Shopique — quality fashion for every occasion.",
+    "price": 1699,
+    "images": [
+      "https://images.unsplash.com/photo-1543163521-1bf539c55dd2?w=400&q=80"
+    ],
+    "badge": "Hot",
+    "rating": 4.4,
+    "reviewCount": 86,
+    "stock": 15,
+    "createdAt": "2026-05-23T05:50:35.773Z",
+    "updatedAt": "2026-05-23T05:50:35.773Z"
+  },
+  {
+    "_id": "e06970a5fbdbb014effb6212",
+    "title": "Monk Strap Shoes",
+    "subTitle": "Monk Strap Shoes",
+    "brand": "Shopique",
+    "collection": "Men's Fashion",
+    "category": "Shoes",
+    "description": "Monk Strap Shoes from Shopique — quality fashion for every occasion.",
+    "price": 3699,
+    "images": [
+      "https://images.unsplash.com/photo-1533867617858-e7b97e060509?w=400&q=80"
+    ],
+    "badge": "New",
+    "rating": 4.7,
+    "reviewCount": 139,
+    "stock": 15,
+    "createdAt": "2026-05-23T05:50:35.814Z",
+    "updatedAt": "2026-05-23T05:50:35.814Z"
+  },
+  {
+    "_id": "607c432cb800a40f17f0e8dd",
+    "title": "Combat Boots Women",
+    "subTitle": "Combat Boots Women",
+    "brand": "Shopique",
+    "collection": "Women's Fashion",
+    "category": "Shoes",
+    "description": "Combat Boots Women from Shopique — quality fashion for every occasion.",
+    "price": 3899,
+    "images": [
+      "https://images.unsplash.com/photo-1512374382149-233c42b6a83b?w=400&q=80"
+    ],
+    "badge": "Hot",
+    "rating": 4.8,
+    "reviewCount": 162,
+    "stock": 15,
+    "createdAt": "2026-05-23T05:50:35.850Z",
+    "updatedAt": "2026-05-23T05:50:35.850Z"
+  },
+  {
+    "_id": "f0812cb5a181292d504ebf4b",
+    "title": "Kids Rainbow Hoodie",
+    "subTitle": "Kids Rainbow Hoodie",
+    "brand": "Shopique",
+    "collection": "Kids' Fashion",
+    "category": "Clothes",
+    "description": "Kids Rainbow Hoodie from Shopique — quality fashion for every occasion.",
+    "price": 899,
+    "images": [
+      "https://images.unsplash.com/photo-1518831959646-742c3a14ebf7?w=400&q=80"
+    ],
+    "badge": "New",
+    "rating": 4.6,
+    "reviewCount": 53,
+    "stock": 15,
+    "createdAt": "2026-05-23T05:50:35.883Z",
+    "updatedAt": "2026-05-23T05:50:35.883Z"
+  },
+  {
+    "_id": "d10ae897388eff79e707bc6c",
+    "title": "Girls Tutu Dress",
+    "subTitle": "Girls Tutu Dress",
+    "brand": "Shopique",
+    "collection": "Kids' Fashion",
+    "category": "Dresses",
+    "description": "Girls Tutu Dress from Shopique — quality fashion for every occasion.",
+    "price": 1199,
+    "images": [
+      "https://images.unsplash.com/photo-1476234251651-f353703a034d?w=400&q=80"
+    ],
+    "badge": "Hot",
+    "rating": 4.7,
+    "reviewCount": 71,
+    "stock": 15,
+    "createdAt": "2026-05-23T05:50:35.920Z",
+    "updatedAt": "2026-05-23T05:50:35.920Z"
+  },
+  {
+    "_id": "d79b589ea9daf6581456513d",
+    "title": "Boys Polo Shirt",
+    "subTitle": "Boys Polo Shirt",
+    "brand": "Shopique",
+    "collection": "Kids' Fashion",
+    "category": "T-shirts",
+    "description": "Boys Polo Shirt from Shopique — quality fashion for every occasion.",
+    "price": 649,
+    "images": [
+      "https://images.unsplash.com/photo-1519457431-44ccd64a579b?w=400&q=80"
+    ],
+    "badge": "",
+    "rating": 4.3,
+    "reviewCount": 38,
+    "stock": 15,
+    "createdAt": "2026-05-23T05:50:35.953Z",
+    "updatedAt": "2026-05-23T05:50:35.953Z"
+  },
+  {
+    "_id": "b7c2ef2487c6563008c64172",
+    "title": "Girls Leggings Set",
+    "subTitle": "Girls Leggings Set",
+    "brand": "Shopique",
+    "collection": "Kids' Fashion",
+    "category": "Clothes",
+    "description": "Girls Leggings Set from Shopique — quality fashion for every occasion.",
+    "price": 849,
+    "images": [
+      "https://images.unsplash.com/photo-1518831959646-742c3a14ebf7?w=400&q=80"
+    ],
+    "badge": "Sale",
+    "rating": 4.4,
+    "reviewCount": 46,
+    "stock": 15,
+    "createdAt": "2026-05-23T05:50:35.986Z",
+    "updatedAt": "2026-05-23T05:50:35.986Z"
+  },
+  {
+    "_id": "bc2b0291ee558939f47e233a",
+    "title": "Boys Jogger Set",
+    "subTitle": "Boys Jogger Set",
+    "brand": "Shopique",
+    "collection": "Kids' Fashion",
+    "category": "Clothes",
+    "description": "Boys Jogger Set from Shopique — quality fashion for every occasion.",
+    "price": 999,
+    "images": [
+      "https://images.unsplash.com/photo-1519238263530-99bdd11df2ea?w=400&q=80"
+    ],
+    "badge": "New",
+    "rating": 4.5,
+    "reviewCount": 59,
+    "stock": 15,
+    "createdAt": "2026-05-23T05:50:36.019Z",
+    "updatedAt": "2026-05-23T05:50:36.019Z"
+  },
+  {
+    "_id": "7a6ac4c9a1ae838b26e29c33",
+    "title": "Girls Floral Blouse",
+    "subTitle": "Girls Floral Blouse",
+    "brand": "Shopique",
+    "collection": "Kids' Fashion",
+    "category": "T-shirts",
+    "description": "Girls Floral Blouse from Shopique — quality fashion for every occasion.",
+    "price": 749,
+    "images": [
+      "https://images.unsplash.com/photo-1476234251651-f353703a034d?w=400&q=80"
+    ],
+    "badge": "",
+    "rating": 4.2,
+    "reviewCount": 33,
+    "stock": 15,
+    "createdAt": "2026-05-23T05:50:36.044Z",
+    "updatedAt": "2026-05-23T05:50:36.044Z"
+  },
+  {
+    "_id": "d47f8ff7fb2e150f58886198",
+    "title": "Kids Sweatshirt",
+    "subTitle": "Kids Sweatshirt",
+    "brand": "Shopique",
+    "collection": "Kids' Fashion",
+    "category": "Clothes",
+    "description": "Kids Sweatshirt from Shopique — quality fashion for every occasion.",
+    "price": 799,
+    "images": [
+      "https://images.unsplash.com/photo-1518831959646-742c3a14ebf7?w=400&q=80"
+    ],
+    "badge": "Hot",
+    "rating": 4.6,
+    "reviewCount": 64,
+    "stock": 15,
+    "createdAt": "2026-05-23T05:50:36.069Z",
+    "updatedAt": "2026-05-23T05:50:36.069Z"
+  },
+  {
+    "_id": "8796b898141d84f6ae723e58",
+    "title": "Boys Formal Shirt",
+    "subTitle": "Boys Formal Shirt",
+    "brand": "Shopique",
+    "collection": "Kids' Fashion",
+    "category": "T-shirts",
+    "description": "Boys Formal Shirt from Shopique — quality fashion for every occasion.",
+    "price": 849,
+    "images": [
+      "https://images.unsplash.com/photo-1519457431-44ccd64a579b?w=400&q=80"
+    ],
+    "badge": "New",
+    "rating": 4.3,
+    "reviewCount": 29,
+    "stock": 15,
+    "createdAt": "2026-05-23T05:50:36.094Z",
+    "updatedAt": "2026-05-23T05:50:36.094Z"
+  },
+  {
+    "_id": "72f8d4b90d477af0447036af",
+    "title": "Girls Party Frock",
+    "subTitle": "Girls Party Frock",
+    "brand": "Shopique",
+    "collection": "Kids' Fashion",
+    "category": "Dresses",
+    "description": "Girls Party Frock from Shopique — quality fashion for every occasion.",
+    "price": 1499,
+    "images": [
+      "https://images.unsplash.com/photo-1476234251651-f353703a034d?w=400&q=80"
+    ],
+    "badge": "Sale",
+    "rating": 4.8,
+    "reviewCount": 87,
+    "stock": 15,
+    "createdAt": "2026-05-23T05:50:36.119Z",
+    "updatedAt": "2026-05-23T05:50:36.119Z"
+  },
+  {
+    "_id": "832d7324daf36f570a86e6b4",
+    "title": "Kids Track Suit",
+    "subTitle": "Kids Track Suit",
+    "brand": "Shopique",
+    "collection": "Kids' Fashion",
+    "category": "Clothes",
+    "description": "Kids Track Suit from Shopique — quality fashion for every occasion.",
+    "price": 1199,
+    "images": [
+      "https://images.unsplash.com/photo-1519238263530-99bdd11df2ea?w=400&q=80"
+    ],
+    "badge": "",
+    "rating": 4.4,
+    "reviewCount": 42,
+    "stock": 15,
+    "createdAt": "2026-05-23T05:50:36.145Z",
+    "updatedAt": "2026-05-23T05:50:36.145Z"
+  },
+  {
+    "_id": "1d4dba72301082cc942bfed3",
+    "title": "Boys Chino Pants",
+    "subTitle": "Boys Chino Pants",
+    "brand": "Shopique",
+    "collection": "Kids' Fashion",
+    "category": "Denim",
+    "description": "Boys Chino Pants from Shopique — quality fashion for every occasion.",
+    "price": 899,
+    "images": [
+      "https://images.unsplash.com/photo-1622290291468-a28f7a7dc6a8?w=400&q=80"
+    ],
+    "badge": "New",
+    "rating": 4.2,
+    "reviewCount": 27,
+    "stock": 15,
+    "createdAt": "2026-05-23T05:50:36.176Z",
+    "updatedAt": "2026-05-23T05:50:36.176Z"
+  },
+  {
+    "_id": "55d80555a956387869962ec1",
+    "title": "Girls Cardigan",
+    "subTitle": "Girls Cardigan",
+    "brand": "Shopique",
+    "collection": "Kids' Fashion",
+    "category": "Clothes",
+    "description": "Girls Cardigan from Shopique — quality fashion for every occasion.",
+    "price": 999,
+    "images": [
+      "https://images.unsplash.com/photo-1518831959646-742c3a14ebf7?w=400&q=80"
+    ],
+    "badge": "Hot",
+    "rating": 4.5,
+    "reviewCount": 54,
+    "stock": 15,
+    "createdAt": "2026-05-23T05:50:36.203Z",
+    "updatedAt": "2026-05-23T05:50:36.203Z"
+  },
+  {
+    "_id": "83bd7d1daa719ad01ac3889e",
+    "title": "Kids Raincoat",
+    "subTitle": "Kids Raincoat",
+    "brand": "Shopique",
+    "collection": "Kids' Fashion",
+    "category": "Coats",
+    "description": "Kids Raincoat from Shopique — quality fashion for every occasion.",
+    "price": 1299,
+    "images": [
+      "https://images.unsplash.com/photo-1604671801908-6f0c6a092c05?w=400&q=80"
+    ],
+    "badge": "New",
+    "rating": 4.7,
+    "reviewCount": 61,
+    "stock": 15,
+    "createdAt": "2026-05-23T05:50:36.227Z",
+    "updatedAt": "2026-05-23T05:50:36.227Z"
+  },
+  {
+    "_id": "c6d10eefaa47282e71a62237",
+    "title": "Boys Denim Jacket Kids",
+    "subTitle": "Boys Denim Jacket Kids",
+    "brand": "Shopique",
+    "collection": "Kids' Fashion",
+    "category": "Jackets",
+    "description": "Boys Denim Jacket Kids from Shopique — quality fashion for every occasion.",
+    "price": 1499,
+    "images": [
+      "https://images.unsplash.com/photo-1519238263530-99bdd11df2ea?w=400&q=80"
+    ],
+    "badge": "",
+    "rating": 4.4,
+    "reviewCount": 39,
+    "stock": 15,
+    "createdAt": "2026-05-23T05:50:36.250Z",
+    "updatedAt": "2026-05-23T05:50:36.250Z"
+  },
+  {
+    "_id": "a3e4641835df7d35f7c8d48a",
+    "title": "Girls Denim Skirt",
+    "subTitle": "Girls Denim Skirt",
+    "brand": "Shopique",
+    "collection": "Kids' Fashion",
+    "category": "Denim",
+    "description": "Girls Denim Skirt from Shopique — quality fashion for every occasion.",
+    "price": 849,
+    "images": [
+      "https://images.unsplash.com/photo-1476234251651-f353703a034d?w=400&q=80"
+    ],
+    "badge": "Sale",
+    "rating": 4.3,
+    "reviewCount": 32,
+    "stock": 15,
+    "createdAt": "2026-05-23T05:50:36.272Z",
+    "updatedAt": "2026-05-23T05:50:36.272Z"
+  },
+  {
+    "_id": "96e4cd6b1e5c153bf54d8963",
+    "title": "Kids Pajama Set",
+    "subTitle": "Kids Pajama Set",
+    "brand": "Shopique",
+    "collection": "Kids' Fashion",
+    "category": "Clothes",
+    "description": "Kids Pajama Set from Shopique — quality fashion for every occasion.",
+    "price": 699,
+    "images": [
+      "https://images.unsplash.com/photo-1518831959646-742c3a14ebf7?w=400&q=80"
+    ],
+    "badge": "Hot",
+    "rating": 4.6,
+    "reviewCount": 78,
+    "stock": 15,
+    "createdAt": "2026-05-23T05:50:36.298Z",
+    "updatedAt": "2026-05-23T05:50:36.298Z"
+  },
+  {
+    "_id": "9696ad22919fff57dd4bff6e",
+    "title": "Boys Blazer",
+    "subTitle": "Boys Blazer",
+    "brand": "Shopique",
+    "collection": "Kids' Fashion",
+    "category": "Jackets",
+    "description": "Boys Blazer from Shopique — quality fashion for every occasion.",
+    "price": 1799,
+    "images": [
+      "https://images.unsplash.com/photo-1519457431-44ccd64a579b?w=400&q=80"
+    ],
+    "badge": "New",
+    "rating": 4.5,
+    "reviewCount": 44,
+    "stock": 15,
+    "createdAt": "2026-05-23T05:50:36.328Z",
+    "updatedAt": "2026-05-23T05:50:36.328Z"
+  },
+  {
+    "_id": "3281eec2c8bed32a4ab3fe4a",
+    "title": "Girls Dungaree",
+    "subTitle": "Girls Dungaree",
+    "brand": "Shopique",
+    "collection": "Kids' Fashion",
+    "category": "Clothes",
+    "description": "Girls Dungaree from Shopique — quality fashion for every occasion.",
+    "price": 1099,
+    "images": [
+      "https://images.unsplash.com/photo-1476234251651-f353703a034d?w=400&q=80"
+    ],
+    "badge": "",
+    "rating": 4.4,
+    "reviewCount": 37,
+    "stock": 15,
+    "createdAt": "2026-05-23T05:50:36.354Z",
+    "updatedAt": "2026-05-23T05:50:36.354Z"
+  },
+  {
+    "_id": "a045dc001a70a993136aef31",
+    "title": "Kids Beanie Glove Set",
+    "subTitle": "Kids Beanie Glove Set",
+    "brand": "Shopique",
+    "collection": "Kids' Fashion",
+    "category": "Accessories",
+    "description": "Kids Beanie Glove Set from Shopique — quality fashion for every occasion.",
+    "price": 499,
+    "images": [
+      "https://images.unsplash.com/photo-1604671801908-6f0c6a092c05?w=400&q=80"
+    ],
+    "badge": "Sale",
+    "rating": 4.2,
+    "reviewCount": 23,
+    "stock": 15,
+    "createdAt": "2026-05-23T05:50:36.379Z",
+    "updatedAt": "2026-05-23T05:50:36.379Z"
+  },
+  {
+    "_id": "8176699b12d117b892cb60ce",
+    "title": "Boys Puffer Vest",
+    "subTitle": "Boys Puffer Vest",
+    "brand": "Shopique",
+    "collection": "Kids' Fashion",
+    "category": "Jackets",
+    "description": "Boys Puffer Vest from Shopique — quality fashion for every occasion.",
+    "price": 1199,
+    "images": [
+      "https://images.unsplash.com/photo-1519238263530-99bdd11df2ea?w=400&q=80"
+    ],
+    "badge": "Hot",
+    "rating": 4.6,
+    "reviewCount": 56,
+    "stock": 15,
+    "createdAt": "2026-05-23T05:50:36.405Z",
+    "updatedAt": "2026-05-23T05:50:36.405Z"
+  },
+  {
+    "_id": "c1dc5e54c8f21b8839bcb861",
+    "title": "Girls Printed Shorts",
+    "subTitle": "Girls Printed Shorts",
+    "brand": "Shopique",
+    "collection": "Kids' Fashion",
+    "category": "Denim",
+    "description": "Girls Printed Shorts from Shopique — quality fashion for every occasion.",
+    "price": 649,
+    "images": [
+      "https://images.unsplash.com/photo-1622290291468-a28f7a7dc6a8?w=400&q=80"
+    ],
+    "badge": "New",
+    "rating": 4.3,
+    "reviewCount": 31,
+    "stock": 15,
+    "createdAt": "2026-05-23T05:50:36.436Z",
+    "updatedAt": "2026-05-23T05:50:36.436Z"
+  },
+  {
+    "_id": "5d248288e57feb207e478d0f",
+    "title": "Cable Knit Sweater",
+    "subTitle": "Cable Knit Sweater",
+    "brand": "Shopique",
+    "collection": "Women's Fashion",
+    "category": "Clothes",
+    "description": "Cable Knit Sweater from Shopique — quality fashion for every occasion.",
+    "price": 2199,
+    "images": [
+      "https://images.unsplash.com/photo-1581044777550-4cfa60707c03?w=400&q=80"
+    ],
+    "badge": "New",
+    "rating": 4.6,
+    "reviewCount": 94,
+    "stock": 15,
+    "createdAt": "2026-05-23T05:50:36.464Z",
+    "updatedAt": "2026-05-23T05:50:36.464Z"
+  },
+  {
+    "_id": "631ba70c4f34bf1a80cf4451",
+    "title": "Linen Blazer Set",
+    "subTitle": "Linen Blazer Set",
+    "brand": "Shopique",
+    "collection": "Women's Fashion",
+    "category": "Clothes",
+    "description": "Linen Blazer Set from Shopique — quality fashion for every occasion.",
+    "price": 2899,
+    "images": [
+      "https://images.unsplash.com/photo-1591047139829-d91aecb6caea?w=400&q=80"
+    ],
+    "badge": "",
+    "rating": 4.5,
+    "reviewCount": 72,
+    "stock": 15,
+    "createdAt": "2026-05-23T05:50:36.494Z",
+    "updatedAt": "2026-05-23T05:50:36.494Z"
+  },
+  {
+    "_id": "2780acf7a2cd192e9815634a",
+    "title": "Wide Leg Trousers",
+    "subTitle": "Wide Leg Trousers",
+    "brand": "Shopique",
+    "collection": "Women's Fashion",
+    "category": "Clothes",
+    "description": "Wide Leg Trousers from Shopique — quality fashion for every occasion.",
+    "price": 1999,
+    "images": [
+      "https://images.unsplash.com/photo-1594938298603-c8148c4b4d0e?w=400&q=80"
+    ],
+    "badge": "Hot",
+    "rating": 4.4,
+    "reviewCount": 61,
+    "stock": 15,
+    "createdAt": "2026-05-23T05:50:36.516Z",
+    "updatedAt": "2026-05-23T05:50:36.516Z"
+  },
+  {
+    "_id": "0400d7988e90b594011abd6c",
+    "title": "Silk Camisole Set",
+    "subTitle": "Silk Camisole Set",
+    "brand": "Shopique",
+    "collection": "Women's Fashion",
+    "category": "Clothes",
+    "description": "Silk Camisole Set from Shopique — quality fashion for every occasion.",
+    "price": 1699,
+    "images": [
+      "https://images.unsplash.com/photo-1544441893-675973e31985?w=400&q=80"
+    ],
+    "badge": "Sale",
+    "rating": 4.3,
+    "reviewCount": 48,
+    "stock": 15,
+    "createdAt": "2026-05-23T05:50:36.548Z",
+    "updatedAt": "2026-05-23T05:50:36.548Z"
+  },
+  {
+    "_id": "112edff048eb7c39a5d2a204",
+    "title": "Wool Cardigan Women",
+    "subTitle": "Wool Cardigan Women",
+    "brand": "Shopique",
+    "collection": "Women's Fashion",
+    "category": "Clothes",
+    "description": "Wool Cardigan Women from Shopique — quality fashion for every occasion.",
+    "price": 2499,
+    "images": [
+      "https://images.unsplash.com/photo-1583496661160-fb5974ca0e8e?w=400&q=80"
+    ],
+    "badge": "",
+    "rating": 4.7,
+    "reviewCount": 118,
+    "stock": 15,
+    "createdAt": "2026-05-23T05:50:36.571Z",
+    "updatedAt": "2026-05-23T05:50:36.571Z"
+  },
+  {
+    "_id": "b871feb47a895357e9c04ba9",
+    "title": "Pleated Midi Skirt",
+    "subTitle": "Pleated Midi Skirt",
+    "brand": "Shopique",
+    "collection": "Women's Fashion",
+    "category": "Clothes",
+    "description": "Pleated Midi Skirt from Shopique — quality fashion for every occasion.",
+    "price": 1799,
+    "images": [
+      "https://images.unsplash.com/photo-1434389677669-e08b4cac3105?w=400&q=80"
+    ],
+    "badge": "New",
+    "rating": 4.5,
+    "reviewCount": 83,
+    "stock": 15,
+    "createdAt": "2026-05-23T05:50:36.597Z",
+    "updatedAt": "2026-05-23T05:50:36.597Z"
+  },
+  {
+    "_id": "55445888c39eed0934acc00e",
+    "title": "Tailored Culottes",
+    "subTitle": "Tailored Culottes",
+    "brand": "Shopique",
+    "collection": "Women's Fashion",
+    "category": "Clothes",
+    "description": "Tailored Culottes from Shopique — quality fashion for every occasion.",
+    "price": 1599,
+    "images": [
+      "https://images.unsplash.com/photo-1509631179647-0177331693ae?w=400&q=80"
+    ],
+    "badge": "",
+    "rating": 4.2,
+    "reviewCount": 44,
+    "stock": 15,
+    "createdAt": "2026-05-23T05:50:36.620Z",
+    "updatedAt": "2026-05-23T05:50:36.620Z"
+  },
+  {
+    "_id": "551b2df4d79c830a74e38cb2",
+    "title": "Fleece Zip Hoodie Women",
+    "subTitle": "Fleece Zip Hoodie Women",
+    "brand": "Shopique",
+    "collection": "Women's Fashion",
+    "category": "Clothes",
+    "description": "Fleece Zip Hoodie Women from Shopique — quality fashion for every occasion.",
+    "price": 1899,
+    "images": [
+      "https://images.unsplash.com/photo-1556821840-3a63f15732ce?w=400&q=80"
+    ],
+    "badge": "Hot",
+    "rating": 4.6,
+    "reviewCount": 97,
+    "stock": 15,
+    "createdAt": "2026-05-23T05:50:36.646Z",
+    "updatedAt": "2026-05-23T05:50:36.646Z"
+  },
+  {
+    "_id": "370b2a3bca57bfd66910bca1",
+    "title": "Men Cotton Chino",
+    "subTitle": "Men Cotton Chino",
+    "brand": "Shopique",
+    "collection": "Men's Fashion",
+    "category": "Clothes",
+    "description": "Men Cotton Chino from Shopique — quality fashion for every occasion.",
+    "price": 1799,
+    "images": [
+      "https://images.unsplash.com/photo-1473966968600-fa801b869a1a?w=400&q=80"
+    ],
+    "badge": "New",
+    "rating": 4.4,
+    "reviewCount": 76,
+    "stock": 15,
+    "createdAt": "2026-05-23T05:50:36.669Z",
+    "updatedAt": "2026-05-23T05:50:36.669Z"
+  },
+  {
+    "_id": "24b65927af57e8c952168929",
+    "title": "Men Merino Sweater",
+    "subTitle": "Men Merino Sweater",
+    "brand": "Shopique",
+    "collection": "Men's Fashion",
+    "category": "Clothes",
+    "description": "Men Merino Sweater from Shopique — quality fashion for every occasion.",
+    "price": 2999,
+    "images": [
+      "https://images.unsplash.com/photo-1618354691373-d851c5c3a990?w=400&q=80"
+    ],
+    "badge": "",
+    "rating": 4.7,
+    "reviewCount": 132,
+    "stock": 15,
+    "createdAt": "2026-05-23T05:50:36.732Z",
+    "updatedAt": "2026-05-23T05:50:36.732Z"
+  },
+  {
+    "_id": "3c6e0e6af1079b284c0667dd",
+    "title": "Men Linen Shirt",
+    "subTitle": "Men Linen Shirt",
+    "brand": "Shopique",
+    "collection": "Men's Fashion",
+    "category": "Clothes",
+    "description": "Men Linen Shirt from Shopique — quality fashion for every occasion.",
+    "price": 1599,
+    "images": [
+      "https://images.unsplash.com/photo-1598033129183-c4f50c736f10?w=400&q=80"
+    ],
+    "badge": "Sale",
+    "rating": 4.5,
+    "reviewCount": 88,
+    "stock": 15,
+    "createdAt": "2026-05-23T05:50:36.780Z",
+    "updatedAt": "2026-05-23T05:50:36.780Z"
+  },
+  {
+    "_id": "96bb7cb2d2b19f66c9444dc3",
+    "title": "Men Cargo Pants",
+    "subTitle": "Men Cargo Pants",
+    "brand": "Shopique",
+    "collection": "Men's Fashion",
+    "category": "Clothes",
+    "description": "Men Cargo Pants from Shopique — quality fashion for every occasion.",
+    "price": 2199,
+    "images": [
+      "https://images.unsplash.com/photo-1624378439575-d8705ad7ae80?w=400&q=80"
+    ],
+    "badge": "",
+    "rating": 4.3,
+    "reviewCount": 65,
+    "stock": 15,
+    "createdAt": "2026-05-23T05:50:36.866Z",
+    "updatedAt": "2026-05-23T05:50:36.866Z"
+  },
+  {
+    "_id": "399432e2438ba416d1b40269",
+    "title": "Men Hooded Sweatshirt",
+    "subTitle": "Men Hooded Sweatshirt",
+    "brand": "Shopique",
+    "collection": "Men's Fashion",
+    "category": "Clothes",
+    "description": "Men Hooded Sweatshirt from Shopique — quality fashion for every occasion.",
+    "price": 1999,
+    "images": [
+      "https://images.unsplash.com/photo-1556821840-3a63f15732ce?w=400&q=80"
+    ],
+    "badge": "Hot",
+    "rating": 4.6,
+    "reviewCount": 111,
+    "stock": 15,
+    "createdAt": "2026-05-23T05:50:36.938Z",
+    "updatedAt": "2026-05-23T05:50:36.938Z"
+  },
+  {
+    "_id": "e532233cbc3d71e5c0f56bba",
+    "title": "Men Knit Polo",
+    "subTitle": "Men Knit Polo",
+    "brand": "Shopique",
+    "collection": "Men's Fashion",
+    "category": "Clothes",
+    "description": "Men Knit Polo from Shopique — quality fashion for every occasion.",
+    "price": 1499,
+    "images": [
+      "https://images.unsplash.com/photo-1625910513163-85fe9f7eb9d4?w=400&q=80"
+    ],
+    "badge": "New",
+    "rating": 4.4,
+    "reviewCount": 59,
+    "stock": 15,
+    "createdAt": "2026-05-23T05:50:36.982Z",
+    "updatedAt": "2026-05-23T05:50:36.982Z"
+  },
+  {
+    "_id": "13ca28112d106e1ae669a837",
+    "title": "Men Wool Blazer",
+    "subTitle": "Men Wool Blazer",
+    "brand": "Shopique",
+    "collection": "Men's Fashion",
+    "category": "Clothes",
+    "description": "Men Wool Blazer from Shopique — quality fashion for every occasion.",
+    "price": 4499,
+    "images": [
+      "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&q=80"
+    ],
+    "badge": "",
+    "rating": 4.8,
+    "reviewCount": 145,
+    "stock": 15,
+    "createdAt": "2026-05-23T05:50:37.006Z",
+    "updatedAt": "2026-05-23T05:50:37.006Z"
+  },
+  {
+    "_id": "0fe549a0e6087419e6ebd835",
+    "title": "Men Jogger Pants",
+    "subTitle": "Men Jogger Pants",
+    "brand": "Shopique",
+    "collection": "Men's Fashion",
+    "category": "Clothes",
+    "description": "Men Jogger Pants from Shopique — quality fashion for every occasion.",
+    "price": 1699,
+    "images": [
+      "https://images.unsplash.com/photo-1516826957135-700dedea698c?w=400&q=80"
+    ],
+    "badge": "Sale",
+    "rating": 4.2,
+    "reviewCount": 52,
+    "stock": 15,
+    "createdAt": "2026-05-23T05:50:37.036Z",
+    "updatedAt": "2026-05-23T05:50:37.036Z"
+  },
+  {
+    "_id": "e35d8f421992b1d2ba1e0957",
+    "title": "Men Flannel Shirt",
+    "subTitle": "Men Flannel Shirt",
+    "brand": "Shopique",
+    "collection": "Men's Fashion",
+    "category": "Clothes",
+    "description": "Men Flannel Shirt from Shopique — quality fashion for every occasion.",
+    "price": 1399,
+    "images": [
+      "https://images.unsplash.com/photo-1596755389378-c31d21fd1273?w=400&q=80"
+    ],
+    "badge": "",
+    "rating": 4.5,
+    "reviewCount": 74,
+    "stock": 15,
+    "createdAt": "2026-05-23T05:50:37.152Z",
+    "updatedAt": "2026-05-23T05:50:37.152Z"
+  },
+  {
+    "_id": "19683ca226ec49311a1bb7bf",
+    "title": "Men Quilted Vest",
+    "subTitle": "Men Quilted Vest",
+    "brand": "Shopique",
+    "collection": "Men's Fashion",
+    "category": "Clothes",
+    "description": "Men Quilted Vest from Shopique — quality fashion for every occasion.",
+    "price": 2499,
+    "images": [
+      "https://images.unsplash.com/photo-1544022613-e87ca75a784a?w=400&q=80"
+    ],
+    "badge": "New",
+    "rating": 4.6,
+    "reviewCount": 86,
+    "stock": 15,
+    "createdAt": "2026-05-23T05:50:37.318Z",
+    "updatedAt": "2026-05-23T05:50:37.318Z"
+  },
+  {
+    "_id": "00f39fe7843f7b371f9f4d7b",
+    "title": "Women Co-ord Set",
+    "subTitle": "Women Co-ord Set",
+    "brand": "Shopique",
+    "collection": "Women's Fashion",
+    "category": "Clothes",
+    "description": "Women Co-ord Set from Shopique — quality fashion for every occasion.",
+    "price": 2799,
+    "images": [
+      "https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=400&q=80"
+    ],
+    "badge": "Hot",
+    "rating": 4.7,
+    "reviewCount": 125,
+    "stock": 15,
+    "createdAt": "2026-05-23T05:50:37.395Z",
+    "updatedAt": "2026-05-23T05:50:37.395Z"
+  },
+  {
+    "_id": "a097209535ecbd8c85c2dc82",
+    "title": "Women Lounge Set",
+    "subTitle": "Women Lounge Set",
+    "brand": "Shopique",
+    "collection": "Women's Fashion",
+    "category": "Clothes",
+    "description": "Women Lounge Set from Shopique — quality fashion for every occasion.",
+    "price": 1499,
+    "images": [
+      "https://images.unsplash.com/photo-1564257631407-4deb1f99d992?w=400&q=80"
+    ],
+    "badge": "",
+    "rating": 4.3,
+    "reviewCount": 56,
+    "stock": 15,
+    "createdAt": "2026-05-23T05:50:37.483Z",
+    "updatedAt": "2026-05-23T05:50:37.483Z"
+  },
+  {
+    "_id": "0be189ae9dbd21479c476125",
+    "title": "Leather Tote Bag",
+    "subTitle": "Leather Tote Bag",
+    "brand": "Shopique",
+    "collection": "Women's Fashion",
+    "category": "Accessories",
+    "description": "Leather Tote Bag from Shopique — quality fashion for every occasion.",
+    "price": 3499,
+    "images": [
+      "https://images.unsplash.com/photo-1584917865442-de89df76afd3?w=400&q=80"
+    ],
+    "badge": "New",
+    "rating": 4.7,
+    "reviewCount": 134,
+    "stock": 15,
+    "createdAt": "2026-05-23T05:50:37.506Z",
+    "updatedAt": "2026-05-23T05:50:37.506Z"
+  },
+  {
+    "_id": "8fa51de36fb40b5adafc8e47",
+    "title": "Men Leather Belt",
+    "subTitle": "Men Leather Belt",
+    "brand": "Shopique",
+    "collection": "Men's Fashion",
+    "category": "Accessories",
+    "description": "Men Leather Belt from Shopique — quality fashion for every occasion.",
+    "price": 999,
+    "images": [
+      "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=400&q=80"
+    ],
+    "badge": "Hot",
+    "rating": 4.4,
+    "reviewCount": 67,
+    "stock": 15,
+    "createdAt": "2026-05-23T05:50:37.554Z",
+    "updatedAt": "2026-05-23T05:50:37.554Z"
+  },
+  {
+    "_id": "caec3b64a1f24953887b8982",
+    "title": "Silk Scarf",
+    "subTitle": "Silk Scarf",
+    "brand": "Shopique",
+    "collection": "Women's Fashion",
+    "category": "Accessories",
+    "description": "Silk Scarf from Shopique — quality fashion for every occasion.",
+    "price": 1299,
+    "images": [
+      "https://images.unsplash.com/photo-1601925260368-ae2f83cf8b7f?w=400&q=80"
+    ],
+    "badge": "Sale",
+    "rating": 4.6,
+    "reviewCount": 78,
+    "stock": 15,
+    "createdAt": "2026-05-23T05:50:37.581Z",
+    "updatedAt": "2026-05-23T05:50:37.581Z"
+  },
+  {
+    "_id": "c0d9307d8c818229d76af1b9",
+    "title": "Aviator Sunglasses",
+    "subTitle": "Aviator Sunglasses",
+    "brand": "Shopique",
+    "collection": "Men's Fashion",
+    "category": "Accessories",
+    "description": "Aviator Sunglasses from Shopique — quality fashion for every occasion.",
+    "price": 1499,
+    "images": [
+      "https://images.unsplash.com/photo-1572635196233-8f9923db1d3f?w=400&q=80"
+    ],
+    "badge": "",
+    "rating": 4.5,
+    "reviewCount": 102,
+    "stock": 15,
+    "createdAt": "2026-05-23T05:50:37.609Z",
+    "updatedAt": "2026-05-23T05:50:37.609Z"
+  },
+  {
+    "_id": "7595cb301a22ea41f9e75666",
+    "title": "Men Watch Classic",
+    "subTitle": "Men Watch Classic",
+    "brand": "Shopique",
+    "collection": "Men's Fashion",
+    "category": "Accessories",
+    "description": "Men Watch Classic from Shopique — quality fashion for every occasion.",
+    "price": 4999,
+    "images": [
+      "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=400&q=80"
+    ],
+    "badge": "Hot",
+    "rating": 4.9,
+    "reviewCount": 198,
+    "stock": 15,
+    "createdAt": "2026-05-23T05:50:37.655Z",
+    "updatedAt": "2026-05-23T05:50:37.655Z"
+  },
+  {
+    "_id": "5f639901e4b574f4dbbbf182",
+    "title": "Woven Straw Hat",
+    "subTitle": "Woven Straw Hat",
+    "brand": "Shopique",
+    "collection": "Women's Fashion",
+    "category": "Accessories",
+    "description": "Woven Straw Hat from Shopique — quality fashion for every occasion.",
+    "price": 899,
+    "images": [
+      "https://images.unsplash.com/photo-1521369909029-2afed882baee?w=400&q=80"
+    ],
+    "badge": "",
+    "rating": 4.2,
+    "reviewCount": 41,
+    "stock": 15,
+    "createdAt": "2026-05-23T05:50:37.680Z",
+    "updatedAt": "2026-05-23T05:50:37.680Z"
+  },
+  {
+    "_id": "14bf7327598359857ed608cd",
+    "title": "Men Cap Snapback",
+    "subTitle": "Men Cap Snapback",
+    "brand": "Shopique",
+    "collection": "Men's Fashion",
+    "category": "Accessories",
+    "description": "Men Cap Snapback from Shopique — quality fashion for every occasion.",
+    "price": 699,
+    "images": [
+      "https://images.unsplash.com/photo-1588850561407-ed78c282e89b?w=400&q=80"
+    ],
+    "badge": "Sale",
+    "rating": 4.3,
+    "reviewCount": 47,
+    "stock": 15,
+    "createdAt": "2026-05-23T05:50:37.702Z",
+    "updatedAt": "2026-05-23T05:50:37.702Z"
+  },
+  {
+    "_id": "4b39e85a453e46080a5970e5",
+    "title": "Pearl Necklace",
+    "subTitle": "Pearl Necklace",
+    "brand": "Shopique",
+    "collection": "Women's Fashion",
+    "category": "Accessories",
+    "description": "Pearl Necklace from Shopique — quality fashion for every occasion.",
+    "price": 2499,
+    "images": [
+      "https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?w=400&q=80"
+    ],
+    "badge": "",
+    "rating": 4.8,
+    "reviewCount": 156,
+    "stock": 15,
+    "createdAt": "2026-05-23T05:50:37.725Z",
+    "updatedAt": "2026-05-23T05:50:37.725Z"
+  },
+  {
+    "_id": "ba4087b11095f5d6d6f76a78",
+    "title": "Kids Backpack",
+    "subTitle": "Kids Backpack",
+    "brand": "Shopique",
+    "collection": "Kids' Fashion",
+    "category": "Accessories",
+    "description": "Kids Backpack from Shopique — quality fashion for every occasion.",
+    "price": 999,
+    "images": [
+      "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=400&q=80"
+    ],
+    "badge": "New",
+    "rating": 4.6,
+    "reviewCount": 62,
+    "stock": 15,
+    "createdAt": "2026-05-23T05:50:37.748Z",
+    "updatedAt": "2026-05-23T05:50:37.748Z"
+  },
+  {
+    "_id": "6f23007682d45a85b93e8b78",
+    "title": "women Sun Hat",
+    "subTitle": "women Sun Hat",
+    "brand": "Shopique",
+    "collection": "Kids' Fashion",
+    "category": "Accessories",
+    "description": "Kids Sun Hat from Shopique — quality fashion for every occasion.",
+    "price": 449,
+    "images": [
+      "/uploads/1779526962363-120587568.jpg",
+      "https://images.unsplash.com/photo-1521369909029-2afed882baee?w=400&q=80"
+    ],
+    "badge": "",
+    "rating": 4.2,
+    "reviewCount": 28,
+    "stock": 15,
+    "createdAt": "2026-05-23T05:50:37.771Z",
+    "updatedAt": "2026-05-23T09:02:42.378Z"
+  },
+  {
+    "_id": "8fd35e465de25fdebc4d23fe",
+    "title": "Leather Wallet Men",
+    "subTitle": "Leather Wallet Men",
+    "brand": "Shopique",
+    "collection": "Men's Fashion",
+    "category": "Accessories",
+    "description": "Leather Wallet Men from Shopique — quality fashion for every occasion.",
+    "price": 1299,
+    "images": [
+      "/uploads/1779526912816-939879670.jpg",
+      "https://images.unsplash.com/photo-1627123424574-724758594e93?w=400&q=80"
+    ],
+    "badge": "New",
+    "rating": 4.5,
+    "reviewCount": 91,
+    "stock": 15,
+    "createdAt": "2026-05-23T05:50:37.795Z",
+    "updatedAt": "2026-05-23T09:01:52.830Z"
+  },
+  {
+    "_id": "fd8905cc7fb8c8112d693e0a",
+    "title": "Cat Eye Sunglasses",
+    "subTitle": "Cat Eye Sunglasses",
+    "brand": "Shopique",
+    "collection": "Women's Fashion",
+    "category": "Accessories",
+    "description": "Cat Eye Sunglasses from Shopique — quality fashion for every occasion.",
+    "price": 1199,
+    "images": [
+      "/uploads/1779526836416-233074467.jpg",
+      "https://images.unsplash.com/photo-1572635196233-8f9923db1d3f?w=400&q=80"
+    ],
+    "badge": "",
+    "rating": 4.4,
+    "reviewCount": 73,
+    "stock": 15,
+    "createdAt": "2026-05-23T05:50:37.819Z",
+    "updatedAt": "2026-05-23T09:00:36.427Z"
+  },
+  {
+    "_id": "8cddc570f312c74331e715d2",
+    "title": "jewllery",
+    "subTitle": "jewllery",
+    "brand": "Shopique",
+    "collection": "Women's Fashion",
+    "category": "Accessories",
+    "description": "— quality fashion for every occasion.",
+    "price": 899,
+    "images": [
+      "/uploads/1779526769313-828739924.jpg",
+      "https://images.unsplash.com/photo-1590874103328-eac142a7f485?w=400&q=80"
+    ],
+    "badge": "Hot",
+    "rating": 4.3,
+    "reviewCount": 58,
+    "stock": 15,
+    "createdAt": "2026-05-23T05:50:37.843Z",
+    "updatedAt": "2026-05-23T08:59:29.327Z"
+  },
+  {
+    "_id": "a903253d1012be39607884c8",
+    "title": "Gold Bracelet Set",
+    "subTitle": "Gold Bracelet Set",
+    "brand": "Shopique",
+    "collection": "Women's Fashion",
+    "category": "Accessories",
+    "description": "Gold Bracelet Set from Shopique — quality fashion for every occasion.",
+    "price": 1899,
+    "images": [
+      "/uploads/1779526595919-212582822.jpg",
+      "https://images.unsplash.com/photo-1611591437281-460bfbeff0a1?w=400&q=80"
+    ],
+    "badge": "",
+    "rating": 4.7,
+    "reviewCount": 112,
+    "stock": 15,
+    "createdAt": "2026-05-23T05:50:37.869Z",
+    "updatedAt": "2026-05-23T08:56:35.929Z"
+  },
+  {
+    "_id": "b3a59eeb7a381077ae33a332",
+    "title": "Men Tie Set",
+    "subTitle": "Men Tie Set",
+    "brand": "Shopique",
+    "collection": "Men's Fashion",
+    "category": "Accessories",
+    "description": "Men Tie Set from Shopique — quality fashion for every occasion.",
+    "price": 799,
+    "images": [
+      "/uploads/1779526468860-865525921.jpg",
+      "https://images.unsplash.com/photo-1617127369429-faa0d3493c5f?w=400&q=80"
+    ],
+    "badge": "Sale",
+    "rating": 4.2,
+    "reviewCount": 39,
+    "stock": 15,
+    "createdAt": "2026-05-23T05:50:37.897Z",
+    "updatedAt": "2026-05-23T08:54:28.874Z"
+  },
+  {
+    "_id": "af4b1eaf20fa543ab04ffa7e",
+    "title": "Hair Claw Clip Set",
+    "subTitle": "Hair Claw Clip Set",
+    "brand": "Shopique",
+    "collection": "Women's Fashion",
+    "category": "Accessories",
+    "description": "Hair Claw Clip Set from Shopique — quality fashion for every occasion.",
+    "price": 1000,
+    "images": [
+      "/uploads/1779526421218-112798167.jpg",
+      "https://images.unsplash.com/photo-1522338242992-e1a54906a8f0?w=400&q=80"
+    ],
+    "badge": "",
+    "rating": 4.1,
+    "reviewCount": 34,
+    "stock": 15,
+    "createdAt": "2026-05-23T05:50:37.919Z",
+    "updatedAt": "2026-05-23T08:53:41.229Z"
+  },
+  {
+    "_id": "d9f43b246dda02a66dde1054",
+    "title": "dress",
+    "subTitle": "dress",
+    "brand": "Shopique",
+    "collection": "Kids' Fashion",
+    "category": "Clothes",
+    "description": "best for summer",
+    "price": 599,
+    "images": [
+      "/uploads/1779526688058-722480813.jpg",
+      "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=400&q=80"
+    ],
+    "badge": "New",
+    "rating": 4.5,
+    "reviewCount": 45,
+    "stock": 15,
+    "createdAt": "2026-05-23T05:50:37.944Z",
+    "updatedAt": "2026-05-23T08:58:08.072Z"
+  },
+  {
+    "_id": "783fe84e6ad0753cbffcd91f",
+    "title": "Travel Duffel Bag",
+    "subTitle": "Travel Duffel Bag",
+    "brand": "Shopique",
+    "collection": "Men's Fashion",
+    "category": "Accessories",
+    "description": "Travel Duffel Bag from Shopique — quality fashion for every occasion.",
+    "price": 3999,
+    "images": [
+      "/uploads/1779527098838-156424257.jpg",
+      "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=400&q=80"
+    ],
+    "badge": "",
+    "rating": 4.6,
+    "reviewCount": 128,
+    "stock": 15,
+    "createdAt": "2026-05-23T05:50:37.968Z",
+    "updatedAt": "2026-05-23T09:04:58.846Z"
+  },
+  {
+    "_id": "3be6db389ae0baf8c72c77d1",
+    "title": "Charm Bracelet Kids",
+    "subTitle": "Charm Bracelet Kids",
+    "brand": "Shopique",
+    "collection": "Kids' Fashion",
+    "category": "Accessories",
+    "description": "Charm Bracelet Kids from Shopique — quality fashion for every occasion.",
+    "price": 99999,
+    "images": [
+      "/uploads/1779521345153-923259982.jpg",
+      "https://images.unsplash.com/photo-1611591437281-460bfbeff0a1?w=400&q=80"
+    ],
+    "badge": "Hot",
+    "rating": 4.4,
+    "reviewCount": 36,
+    "stock": 15,
+    "createdAt": "2026-05-23T05:50:37.992Z",
+    "updatedAt": "2026-05-23T07:29:05.166Z"
+  },
+  {
+    "_id": "340aaf18c0e16110bef15d08",
+    "title": "causal outfits",
+    "subTitle": "causal outfits",
+    "brand": "Shopique",
+    "category": "Dresses",
+    "collection": "Women's Fashion",
+    "badge": "",
+    "price": 55000,
+    "description": "best collection",
+    "images": [
+      "/uploads/1779516208664-401163926.jpg"
+    ],
+    "stock": 10,
+    "rating": 0,
+    "reviewCount": 0,
+    "createdAt": "2026-05-23T06:03:28.672Z",
+    "updatedAt": "2026-05-23T09:23:17.568Z"
+  },
+  {
+    "_id": "fd8ae37ef37dde4a07507866",
+    "title": "summers dress",
+    "subTitle": "summers dress",
+    "brand": "Shopique",
+    "category": "Dresses",
+    "collection": "Women's Fashion",
+    "badge": "",
+    "price": 10000,
+    "description": "summer collection",
+    "images": [
+      "/uploads/1779526223141-421419010.jpg"
+    ],
+    "stock": 15,
+    "rating": 4.5,
+    "reviewCount": 0,
+    "createdAt": "2026-05-23T08:50:23.152Z",
+    "updatedAt": "2026-05-23T09:17:11.301Z"
+  },
+  {
+    "_id": "c6fbc875789b008ae73afa9a",
+    "title": "girls dress",
+    "subTitle": "girls dress",
+    "brand": "Shopique",
+    "category": "Dresses",
+    "collection": "Women's Fashion",
+    "badge": "",
+    "price": 3000,
+    "description": "gdygdkhdjgydgyefgfugfu",
+    "images": [
+      "/uploads/1779528149544-405269847.jpg"
+    ],
+    "stock": 15,
+    "rating": 4.5,
+    "reviewCount": 0,
+    "createdAt": "2026-05-23T09:22:29.555Z",
+    "updatedAt": "2026-05-23T09:22:29.555Z"
+  }
+]

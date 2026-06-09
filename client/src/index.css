@@ -1,0 +1,147 @@
+@tailwind base;
+@tailwind utilities;
+@tailwind components;
+
+:root {
+  --primary: #ff7e7e;
+  --primary-dark: #f06a6a;
+  --primary-soft: #fff0ef;
+  --text-dark: #1a1a1a;
+  --text-light: #666666;
+  --bg-light: #fff8f7;
+  --border-soft: #f0e4e4;
+  --shadow-soft: 0 8px 30px rgba(255, 126, 126, 0.12);
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    font-family: 'DM Sans', system-ui, sans-serif;
+    color: var(--text-dark);
+    background: #ffffff;
+    overflow-x: hidden;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    font-family: 'Poppins', system-ui, sans-serif;
+  }
+
+  img:not(.product-image):not(.hero-image):not(.collection-image) {
+    @apply max-w-full h-auto;
+  }
+
+  .product-image-container {
+    width: 100%;
+    height: 260px;
+    overflow: hidden;
+    position: relative;
+    flex-shrink: 0;
+    background-color: var(--primary-soft);
+  }
+
+  .product-image-container img.product-image {
+    width: 100%;
+    height: 100%;
+    max-width: none;
+    object-fit: cover;
+    object-position: center top;
+    display: block;
+  }
+
+  .hero-image-wrap,
+  .collection-image-wrap {
+    position: relative;
+    overflow: hidden;
+  }
+
+  .hero-image,
+  .collection-image {
+    width: 100%;
+    height: 100%;
+    max-width: none;
+    object-fit: cover;
+    display: block;
+  }
+
+  button {
+    @apply touch-manipulation;
+  }
+}
+
+@layer utilities {
+  .font-heading {
+    font-family: 'Poppins', system-ui, sans-serif;
+  }
+
+  .font-body {
+    font-family: 'DM Sans', system-ui, sans-serif;
+  }
+
+  .text-primary {
+    color: var(--primary);
+  }
+
+  .bg-primary {
+    background-color: var(--primary);
+  }
+
+  .bg-primary-soft {
+    background-color: var(--primary-soft);
+  }
+
+  .border-primary {
+    border-color: var(--primary);
+  }
+
+  .btn-primary {
+    background-color: var(--primary);
+    color: #fff;
+    transition: background-color 0.25s ease, transform 0.25s ease;
+  }
+
+  .btn-primary:hover {
+    background-color: var(--primary-dark);
+  }
+
+  .section-title {
+    @apply font-heading text-2xl md:text-3xl font-semibold text-center text-primary relative inline-block;
+  }
+
+  .section-title::after {
+    content: '';
+    @apply block w-16 h-1 bg-primary rounded-full mx-auto mt-2;
+  }
+
+  .shop-container {
+    @apply w-full max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-8;
+  }
+
+  .animate-fadeIn {
+    animation: fadeIn 0.4s ease-out;
+  }
+
+  .card-shadow {
+    box-shadow: var(--shadow-soft);
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

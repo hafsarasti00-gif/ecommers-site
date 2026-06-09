@@ -1,0 +1,617 @@
+<div className="min-h-screen flex items-center justify-center bg-gradient-to-tr from-rose-100 via-purple-200 to-teal-100">
+  <h1 className="text-center font-black text-6xl text-purple-600/80 drop-shadow-sm">
+    Stay Magical ✨
+  </h1>
+</div>
+
+
+
+
+
+
+/// modle routes 
+
+title:{
+    type: String,
+    require:true },
+
+
+
+import { StrictMode } from 'react'
+import { createRoot } from 'react-dom/client'
+import './index.css'
+import App from './App.jsx'
+import { staticRouterProvider} from 'react-router-dom'
+
+createRoot(document.getElementById('root')).render(
+  <StrictMode>
+    <App />
+  </StrictMode>,
+)
+
+
+
+
+
+
+
+
+
+
+
+
+
+import { configureStore, combineReducers } from '@reduxjs/toolkit'
+
+const reducer = combineReducers({
+  // your reducers will go here
+})
+
+const store = configureStore({
+  reducer,
+})
+
+
+
+
+
+
+
+
+
+
+
+
+import React, { useState, useEffect } from 'react';
+import axios from 'axios';
+import Loader from '../layouts/Loader';
+import apis from '../config/apis';
+
+const Index = () => {
+    const [loader, setLoader] = useState(false)
+    const [products, setProducts] = useState([])
+
+    useEffect(() => { //// hook render
+        getProducts()
+    }, [])
+}
+
+const getProducts = async () => {
+    try {
+        setLoader(true)
+        const { data } = await axios.get(apis.prod)
+        const { total, products } = data
+        setProducts(products)
+        setLoader(false)
+    } catch (err) {
+        setLoader(false)
+        console.log(err.message)
+
+
+    }
+}
+
+
+
+
+
+
+
+    <div className=' bg-gradient-to-r from-purple-500 via-yellow-500 to-red-200 min-h-screen text-black'>
+   <h1 className='text-center font-extrabold text-5xl  border-2 border-black hover:text-white'>shopeWave.com</h1>
+</div>
+
+
+jab ham galat name  ki file ko import klerte han tunodemon crash hogta h 
+or export main bass products likhna han users nahi    linking wli har file ko check kero ok or aik or kam code tu paste na kero har bar likho yad ho gaye ga  
+
+
+
+
+
+
+
+
+import express from "express";
+import dotenv from "dotenv";
+
+const app = express();
+dotenv.config({ path: "./src/config.env" });
+
+
+app.get("/api/v1",(req,res)=>{res.json('api is running')})
+import products from "./routes/productsroutes.js";
+
+app.use ("/api/v1/products",products)
+
+
+const port = 4321
+
+app.listen(port, () => {
+    console.log(`Server is running on port http://localhost:${port}/api/v1`);
+})
+
+export default products
+
+
+import express from "express";
+import * as pc from "../controllers/productscontroller.js";
+ const products =express.Router()
+
+
+
+ products.get("/",getproducts)
+
+
+products.route("/")
+.get(pc.getproducts)
+.post(pc.addproduct)
+  products.route("/:id").get(pc.getProducts)
+  .put(pc.editProduct)
+  .delete(pc.deleteProduct)
+///fetch single 
+
+
+
+ export default products // step np4  export router
+
+
+
+
+
+
+
+
+import products from "../model/products.model.js";
+
+
+
+// c1
+const getProduct = async (req, res) => {
+  try {
+    const products = await Product.find(); /// SELECT * FROM products (SQL)
+    const total = products.length;
+    if (total == 0) {
+      return res.json({
+        display: "No Products",
+      });
+    }
+    res.json({
+      total: `we have ${total} products in our database `,
+      products: products,
+    });
+  } catch (err) {
+    return res.json({
+      error: err.message,
+    });
+  }
+};
+///c2 my product 
+
+const addproduct = async (req, res) => {
+  try {
+    const { title, subtitle, brand, category, price, description } = req.body
+    /*all fields are requaired*/
+    if (!title || subtitle || brand || category || price || !description) {
+
+    }
+    res.json({
+      error: 'all feilds are required!'
+    })
+
+    await new product(
+      title, subtitle, brand, category, price, description
+    ).save()
+    res.json({
+      message: 'new product inserted succesfully',
+    });
+
+  } catch (err) {
+    return res.json({
+      error: err.message,
+    });
+  }
+
+};
+
+//c2 retervive single product by id 
+
+const getproducts = async (req, res) => {
+  try {
+
+
+    //get url:id 
+    const id = req.pramas.id
+    const product = await product.findbyId(id).get ///select from product by id sql
+
+
+    if (!product) {
+      return res.json({
+        display: `product not found of this id: ${id}`
+      });
+    }
+
+
+
+    res.jeson({
+      product
+    })
+
+
+
+  } catch (err) {
+    return res.json({
+      error: err.message,
+    });
+  }
+}
+// c4 update existing product from code 
+
+const editProduct = async (req, res) => {
+  try {
+
+   const body =req.body /// react form use state 
+   const id = req.params.id 
+   await product.findbyIdAndUpdate(id,body, {new:true})
+ res.json(
+  {
+    message: 'product updated successfully'
+  }
+ )
+
+
+  } catch (err) {
+    return res.json({
+      error: err.message,
+    });
+  }
+}
+//c5 detete those which are alreaddy in  it 
+
+const deleteProduct = async (req, res) => {
+  try {
+              const id =req.params.id 
+await products.findbyIdAndDelete(id,)
+
+res.json(
+  {
+    message: 'product deleted succesfully ',deletedProduct
+  }
+)
+
+
+  } catch (err) {
+    return res.json({
+      error: err.message,
+    });
+  }
+}
+
+export {
+  getProducts,
+  addproduct,
+  getProduct,
+  editProduct,
+  deleteProduct,
+};
+
+
+
+
+
+
+
+
+
+
+
+// src/App.jsx
+import React from 'react';
+
+
+const App = () => {
+  return (
+
+
+    <div className=' bg-gradient-to-r from-teal-600 via-yellow-200 to-teal-600 min-h-screen text-white'>
+  
+   <h1 className=' bg-gradient-to-l bg-purple-800 via-purple-400 py-4 px-3 text-center text-4xl font-extrabold  border-2 border-black hover:text-black'>shopeWave.com✨</h1>
+</div>
+);
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+export default App;
+
+
+
+
+
+
+
+18 January 2026 
+https://drive.google.com/file/d/1e_dcIdkOFNlvu68dG-cpLpyXPrIA9fsI/view?usp=drive_link 
+
+16 January 2026
+https://drive.google.com/file/d/160WhuuK-26TgmKpLllnHt-ilJRpibeav/view?usp=drive_link
+
+9 January 2026
+https://drive.google.com/file/d/19IJ2Ukmr1NxkPMpkJTTQM5rZE5RrCTlK/view?usp=drive_link
+
+4 January 2026
+https://drive.google.com/file/d/1TgWsrYx87oA7_9A9A1vOqpqHuQNiEY70/view?usp=drive_link
+
+3 January 2026 
+https://youtube.com/live/soajb4-NtcA
+
+2 January 2026
+https://youtube.com/live/n7h7aKYBbQM
+
+
+20 December 2025
+https://youtube.com/live/iRUQAJX02vY
+20/12/2025
+https://youtube.com/live/OH7cCWpx5Ng
+21/12/2025
+
+
+
+27 December 2026 
+Don't know 
+https://youtube.com/live/DZo3vjEBROo?feature=share
+27/12/2025
+
+
+
+https://youtube.com/live/DZo3vjEBROo?feature=share
+27/12/2025 same link as uper link 
+
+
+
+28 December 2025 
+https://youtube.com/live/OCiDsAPmmzQ
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+// src/App.jsx
+import React from 'react';
+
+
+const App = () => {
+  return (
+
+
+    <div className=' bg-gradient-to-r from-teal-600 via-yellow-200 to-teal-600 min-h-screen text-white'>
+  
+   
+   
+   
+   <h1 className =' bg-gradient-to-l bg-purple-800 via-purple-400 py-4 px-3 text-center text-4xl font-extrabold  border-2 border-black hover:text-black'>shopeWave.com</h1>
+
+
+<nav className="flex justify-center gap-6 py-4 text-white font-bold italic">
+  <a href="#">Home</a>
+  <a href="#">About</a>
+  <a href="#">Contactus</a>
+  <a href="#">Login</a>
+  <a href="#">Signup</a>
+</nav>
+
+
+</div>
+
+
+
+
+
+);
+
+}
+
+
+
+
+export default App;
+
+
+
+
+
+
+
+
+
+
+
+
+import React, { useState } from 'react';
+import Img from './img/Dress.jpg';
+
+
+const App = () => {
+  const [isSidebarOpen, setIsSidebarOpen] = useState(true);
+  const [isCategoryOpen, setIsCategoryOpen] = useState(false);
+
+  return (
+    <div className="flex min-h-screen bg-gradient-to-r from-teal-800 via-purple-300 to-teal-600 overflow-x-hidden">
+      
+      {/* LEFT SIDEBAR */}
+      <div 
+        className={`bg-gray-900 text-white flex flex-col border-r-2 border-black 
+          transition-all duration-300 ease-in-out
+          ${isSidebarOpen ? 'w-64' : 'w-0 overflow-hidden border-none'}`}
+      >
+    
+
+
+
+        <div className="p-6 text-2xl font-bold border-b border-gray-700 text-yellow-500 italic whitespace-nowrap">
+          Dashboard
+        </div>
+        
+        <nav className="p-4">
+          <button 
+            onClick={() => setIsCategoryOpen(!isCategoryOpen)}
+            className="w-full flex justify-between items-center py-3 px-4 bg-purple-800 hover:bg-purple-900 rounded-lg font-bold transition-all whitespace-nowrap"
+          >
+            Categories <span>{isCategoryOpen ? '▲' : '▼'}</span>
+          </button>
+
+          {isCategoryOpen && (
+            <div className="mt-2 ml-4 space-y-2 border-l-2 border-purple-500 pl-4">
+              <button className="block w-full text-left py-2 hover:text-yellow-400 font-semibold text-sm whitespace-nowrap">
+                Men Dress
+              </button>
+              <button className="block w-full text-left py-2 hover:text-yellow-400 font-semibold text-sm whitespace-nowrap">
+                Women Dress
+              </button>
+              <button className="block w-full text-left py-2 hover:text-yellow-400 font-semibold text-sm whitespace-nowrap">
+                Jewellery
+              </button>
+              <button className="block w-full text-left py-2 hover:text-yellow-400 font-semibold text-sm whitespace-nowrap">
+                Makeup
+              </button>
+            </div>
+          )}
+        </nav>
+      </div>
+
+      {/* MAIN CONTENT AREA */}
+      <div className="flex-1 flex flex-col min-w-0">
+        
+        {/* HEADER - with menu button on RIGHT */}
+        <header className="bg-purple-800 py-4 px-5 sm:px-6 flex justify-between items-center border-b-2 border-black shadow-lg">
+          {/* Logo / Title - centered or left */}
+          <div className="flex-1 text-center md:text-left">
+            <h1 className="text-white text-3xl sm:text-4xl text-center font-extrabold uppercase tracking-wide">
+              shopeWave.com ✨
+            </h1>
+
+{/* Top Navigation */}
+              <nav className="flex justify-center gap-6 mt-4 text-white font-bold italic">
+            <a href="#" className="hover:underline">Home</a>
+            <a href="#" className="hover:underline">About</a>
+            <a href="#" className="hover:underline">Contactus</a>
+          <a href="#" className="hover:underline">Login</a>
+          <a href="#" className="hover:underline">Signup</a>
+
+
+
+          </nav>  
+
+
+</div>
+
+          {/* ☰ Button on RIGHT side */}
+          <button 
+            onClick={() => setIsSidebarOpen(!isSidebarOpen)}
+            className="text-white text-3xl font-bold hover:text-yellow-400 transition transform active:scale-90 focus:outline-none"
+            aria-label={isSidebarOpen ? "Close menu" : "Open menu"}
+          >
+            ☰
+          </button>
+        </header> 
+
+  {/* Orange Index Bar (Jo aap miss kar rahi thin) */}
+      <div className="bg-orange-600 text-center py-2 text-white font-bold text-xl border-b-2 border-black">
+        Index
+      </div>
+
+      {/* Product Cards Grid (Main Layout) */}
+      <div className="grid grid-cols-1 md:grid-cols-4 gap-4 p-6">
+        
+        {/* Card Example (Isay aap repeat kar sakti hain) */}
+        <div className="bg-white rounded-lg shadow-lg overflow-hidden border border-gray-300">
+           {/* Placeholder Image */}
+          <img src="client/src/img/download (27).jpg" alt="product" className="w-full h-40 object-cover" />
+          <div className="p-3 text-center text-black font-semibold border-t">
+            men'collection 
+          </div>
+        </div>
+
+        {/* Dusra Card */}
+        <div className="bg-white rounded-lg shadow-lg overflow-hidden border border-gray-300">
+          <img src="client/src/img/download (33).jpg" alt="product" className="w-full h-40 object-cover" />
+          <div className="p-3 text-center text-black font-semibold border-t">
+        shoes wear
+          </div>
+        </div>
+
+        {/* Teesra Card */}
+        <div className="bg-white rounded-lg shadow-lg overflow-hidden border border-gray-300">
+          <img src="client/src/img/download (36).jpg" alt="product" className="w-full h-40 object-cover" />
+          <div className="p-3 text-center text-black font-semibold border-t">
+            kids section
+          </div>
+        </div>
+
+        {/* Chotha Card */}
+        <div className="bg-white rounded-lg shadow-lg overflow-hidden border border-gray-300">
+          <img src="img/download (27).jpg" alt="product" className="w-full h-40 object-cover" />
+          <div className="p-3 text-center text-black font-semibold border-t">      women's wear 
+          </div>
+        </div>
+   </div>
+      </div>
+    </div>
+  );
+};
+
+export default App;
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+i dont whant that picture here make the picture impresive add also remove taht add item icon on top it looks bad and and the buttons like shop and deals are not working and these type of girls in this second picture and also see the primum categery its beautifull make mine jsut like it and 
+do not even touchh other settings backend and my other code and the dashboard disssappers when we goo on large screens 
+please lissten care full i wan you to make the picture on front banner moving i mean slide piuctues but the other thing on the page exept pictures stay still     
+and make the dasboard icon iin the left side not right ok do not addd many thing ok na just change whati said 

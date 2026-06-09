@@ -1,0 +1,15 @@
+/** Static fallback when API is unavailable — mirrors server catalog seed */
+export const allproducts = [
+  { id: 'w1', name: 'Floral Wrap Dress', category: 'Dresses', collection: "Women's Fashion", img: 'https://images.unsplash.com/photo-1572804013309-59a88b7e92f1?w=500&q=80', price: 2499, originalPrice: 2999, badge: 'New', rating: 4.5, reviewCount: 87 },
+  { id: 'w2', name: 'Classic White Blouse', category: 'Dresses', collection: "Women's Fashion", img: 'https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=500&q=80', price: 1299, originalPrice: 1799, badge: 'Hot', rating: 4.0, reviewCount: 64 },
+  { id: 'w3', name: 'High-Waist Jeans', category: 'Denim', collection: "Women's Fashion", img: 'https://images.unsplash.com/photo-1524504388940-b1c1722653e1?w=500&q=80', price: 1899, originalPrice: 2399, badge: '', rating: 4.8, reviewCount: 112 },
+  { id: 'w4', name: 'Oversized Hoodie', category: 'Clothes', collection: "Women's Fashion", img: 'https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=500&q=80', price: 1599, originalPrice: 1999, badge: 'Sale', rating: 4.2, reviewCount: 45 },
+  { id: 'm1', name: 'Slim Fit Chinos', category: 'Denim', collection: "Men's Fashion", img: 'https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=500&q=80', price: 1799, originalPrice: 2299, badge: '', rating: 4.3, reviewCount: 58 },
+  { id: 'm2', name: 'Oxford Button Shirt', category: 'Clothes', collection: "Men's Fashion", img: 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=500&q=80', price: 1499, originalPrice: 1999, badge: 'New', rating: 4.6, reviewCount: 73 },
+  { id: 'm3', name: 'Leather Sneakers', category: 'Shoes', collection: "Men's Fashion", img: 'https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=500&q=80', price: 3299, originalPrice: 3999, badge: '', rating: 4.9, reviewCount: 142 },
+  { id: 'm4', name: 'Classic Denim Jacket', category: 'Denim', collection: "Men's Fashion", img: 'https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?w=500&q=80', price: 2799, originalPrice: 3299, badge: 'Hot', rating: 4.4, reviewCount: 91 },
+  { id: 'k1', name: 'Cute Printed Tee', category: 'T-shirts', collection: "Kids' Fashion", img: 'https://images.unsplash.com/photo-1519457431-44ccd64a579b?w=500&q=80', price: 699, originalPrice: 999, badge: 'New', rating: 4.1, reviewCount: 28 },
+  { id: 'k2', name: 'Kids Denim Shorts', category: 'Denim', collection: "Kids' Fashion", img: 'https://images.unsplash.com/photo-1503919545889-aef636e10ad4?w=500&q=80', price: 899, originalPrice: 1199, badge: '', rating: 3.9, reviewCount: 19 },
+  { id: 'k3', name: 'Girls Floral Dress', category: 'Dresses', collection: "Kids' Fashion", img: 'https://images.unsplash.com/photo-1518831959646-742c3a14ebf7?w=500&q=80', price: 1099, originalPrice: 1499, badge: 'Sale', rating: 4.7, reviewCount: 36 },
+  { id: 'k4', name: 'Kids Sneakers', category: 'Shoes', collection: "Kids' Fashion", img: 'https://images.unsplash.com/photo-1560769629-975ec94e6a86?w=500&q=80', price: 1299, originalPrice: 1699, badge: '', rating: 4.5, reviewCount: 41 },
+];
